@@ -1,0 +1,232 @@
+A LITTLE FURTHER   /   04   FROM SILVER TO OPEN AIR
+Nick’s overnight direction for Windows Codex   ·   Private ASHEN 04 Edition 06
+
+03 E04 is accepted. Leave it exactly as it is, including the fast pass.
+For twenty seconds we’ve watched things strain to leave a desk. Now I want
+the audience to feel the first real drop beneath their feet.
+
+Make 04 in full. Check it, save a playable joined cut and give Nick its
+local path. Continue straight into 05 if 04 passes. Do the same for 06
+only if 05 passes and the measured costs make a third chapter viable.
+Two complete chapters are the aim. The third is a bonus. Work serially.
+No pause for routine replies. Each chapter stays independently editable
+and subject to morning review. Stop before 07. Never spend the night
+polishing a single test or building the rest of the film.
+
+All frame numbers are global, zero-based and inclusive. Silent 1920 × 1080,
+30 fps. Both current music edits agree here. Source seconds = 19 + F/30.
+Use the action cues below even if you have no audio. Director adds music.
+
+              New pictures       Joined pictures     End, exclusive
+04    F648–1254      607              1,255             41.833 s
+05   F1255–1860      606              1,861             62.033 s
+06   F1861–2541      681              2,542             84.733 s
+
+START FROM THE ACTUAL EXIT
+
+Read the installed starter, project OPEN.md and Edits\E04\FIRST_USE.md.
+[ASHEN]\START_HERE.md
+PowerShell 7
+Set-Location -LiteralPath '[FILM]\03'
+& .\Studio\manage.ps1 verify E04
+
+Use the documented fresh project or revision route for each chapter.
+Protect 01 E13, 02 E17 and 03 E04. Use the verified joined E04 opening
+through F647, including the two wall repairs. Masters\03_The_Turn.mp4
+contains the new shot alone. Check Evidence\Main03-match.json and look
+at F635–647 moving. Do not rebuild, grade or render the approved prefix.
+
+04    FROM SILVER TO OPEN AIR    /    source 40.600–60.833 s
+
+F648–799    CUT ON THE BLOW. The moving wood becomes the edge of George
+Cayley’s silver disc. I want to recognise the change of material a moment
+before I realise we’ve changed centuries. No flash, dissolve or pause.
+
+F647 reference in 1920 × 1080 pixels from top left
+  Projected axis (2282.1, 188.3). Ellipse centre (2387.7, 313.6).
+  Semiaxes 1930.1 × 450.7. Tilt 2.91° clockwise.
+  At (960, 548.1) the local radius of curvature is 2857.6,
+  local centre (1796.5, −2184.3). These centres serve different purposes.
+  Wood radius 7.92 mm, 14.21 mm above paper. Field width 6.809 mm.
+  Elevation 16.70°, paper yaw 5.09°. Spin 5.443° per picture.
+  F646 to F647 surface travel including camera is (−117.4, −23.3) px.
+
+Advance the motion one frame through the cut. Carry the same tangent,
+curvature, light and blur. A fine nick in the silver can take over from
+the passing brass fixing. The strongest light runs along the upper bevel
+from left of centre to a bright patch just right of centre. Follow the
+actual glint separately. The wood moves through that light. Sliding the
+entire circle and its reflection left by 117 pixels would spoil the cut.
+
+Let the rotation ease and reveal the machine face of a small, hand-cut
+25.4 mm disc. Give us time to read the broad arched sail, the narrow
+boat-like cradle facing right, fine hatching at the leftward tail and
+the small sloping 1799 below right. Draw it afresh. Avoid the reverse
+force diagram, coin lettering, portrait and milled edge. One lifted burr
+with a tiny shadow will tell us more than a coating of scratches.
+
+F800–950    Follow the upper arched incision. A curl of silver briefly
+steals the light. Slip behind the lip of the cut. Its dark underside is
+now a timber leading edge. The fine marks resolve into ribs and lacing
+at the same angle. Close enough to see the thread bite into the cloth.
+Use real occlusion to hide a cut if useful. Let a broad area below us
+still read as silver. This is an imagined flight inside his design.
+
+F951–1102   Keep the leading edge exactly where the eye expects it.
+One last hairline catches white sunlight. It bends round a stand of
+willows. It’s a river. It was already there.
+
+On the low hit near F956 let a nearby hedge whip beneath us while a far
+ridge barely moves. First cool light from open sky. Suddenly there is an
+entire English valley beneath that edge. Let us feel the height before
+we bank. Uneven fields divided by old hedges, gaps at gates, pollards on
+the water, a little cluster of warm roofs and long oblique shadows.
+Compose a route off a high valley lip. Keep a sense of forward speed.
+
+F1103–1254  Bank on the attack. For the first part, stay with the outer
+wing and let the valley roll. Follow the falling land, then let the
+camera pick up the shadow if needed to get close to the river credibly.
+A gust wrinkles a dark lane into the reflected sky just ahead of us.
+Our shadow crosses gravel in clear shallows and reaches reflected blue.
+Keep the bed, moving water, reflection and shadow distinct. Leave one
+wingspan of clear water beside it. Save the sun, camera and glider poses,
+velocities, shadow path and water phase. No hint of the bird until F1255.
+
+Check in motion. Can you feel the wood continue through the silver cut?
+Do you discover the river yourself? Does your stomach know how high we
+are? Can you follow the one shadow? Repair a failed join locally. Save
+the 1,255-frame checkpoint before opening the next chapter.
+
+05    THE SECOND SHADOW    /    only after 04 passes
+
+F1255–1405  A second shadow draws level. One wingtip opens into separate
+feathers and corrects its bank before the machine does. Now find the
+white stork above it. Long neck straight out, legs trailing, black flight
+feathers carrying the load. Let the outer primaries separate unequally.
+A small adjustment of one wrist is enough. Stay in the same light and
+weather. Give the bird a real articulated body. Never flap to the beat.
+
+F1406–1556  Carry that fan into a drawn study of the wing on paper.
+Follow one curved line into a rib of Otto Lilienthal’s folding glider.
+A last bay opens, a stay comes taut and a diagonal wrinkle pulls out of
+the cotton. Preserve the particular curved rails, radiating ribs, cloth
+panels and tail of the Normal-Segelapparat. Move the rigid pieces by
+their joints. Confine deformation to the cloth that takes the load.
+
+F1557–1708  On the heavy attack go over the brow of a grass hill tight
+to the outer wing. The slope falls away faster than we do. Let seed
+heads skim past, then see the shadow separate from them. Frame out the
+pilot station throughout. Keep the difference between a bird’s flexible
+tip and a loaded fabric wing clear.
+
+F1709–1860  Come low again. Let a single amber stem bend in the passing
+air, rebound and catch the sun. Carry its fine bright edge, angle and
+movement into the wire of a small balance. Save the match and motion.
+Check that the shadow tells us it is alive before we see the bird.
+Save the 1,861-frame checkpoint before deciding whether to start 06.
+
+06    THE FIRST ATTEMPT    /    only after 05 passes and time permits
+
+F1861–2011  The bright wire quivers inside the Wrights’ wind tunnel.
+Show a small metal test section on a delicate working balance. Give the
+air a visible consequence in the linkage. Keep the changes small enough
+to feel like measurement. Reuse the assembly for the next test.
+
+F2012–2162  A matched change of section. This time the pointer passes
+the previous witness mark. Let the curve we have just chosen fill the
+lens and find the same section drawn full size on brown paper.
+
+F2163–2276  The grain of the paper turns to sand. A ruled pencil line
+becomes the downhill launch rail at Kill Devil Hills. Keep the date
+‘14 December 1903’ small, quiet and separately editable. Build the
+Flyer’s actual structure, forward elevator, rigging, fabric bays, drive
+and twin propellers. Read the machine from its left outer wing. Use the
+wing and perspective to keep the pilot position entirely out of view.
+
+F2277–2361  Accelerate downhill. Keep the sand, rail and shadow readable
+as fixed references. Establish a memorable outboard view for the return.
+Record the exact rig, lens, speed, clearances and a recognisable marker.
+
+F2362–2466  Exactly 105 consecutive pictures clear of the ground. One
+unbroken view. For a moment we believe it. The nose comes up too early,
+forward speed bleeds away, the left wing drops. Keep contact out of
+F2466. We will revisit this view for 360 uninterrupted pictures later.
+
+F2467–2532  Left wing strikes first at F2467. The skid breaks. A little
+sand jumps and one wire is still trembling when everything else stops.
+Resist spectacle. Keep the damaged parts and exact camera for the repair.
+
+F2533–2541  Nine intentional frames of near black as the music falls
+away. End there. Save the 2,542-frame checkpoint. No repair or success yet.
+
+Design references if already to hand in the project
+Cayley • Science Museum Group co29509 and Ackroyd, Cayley 250th, Fig. 5 left.
+Lilienthal • Otto Lilienthal Museum and Deutsches Museum, Normal-Segelapparat.
+Wrights • NPS Historical Handbook 34 and Wright Brothers National Memorial.
+Keep the drawings original. No research or downloads required to start.
+
+HOW TO GET THERE OVERNIGHT
+
+• Stay in Nick’s full private ASHEN. The Catch is the floor. Use original
+  artwork bound to dimensional geometry, with relief and surface response
+  appropriate to scale. The closer we get, the more we discover. No people,
+  hands, silhouettes of people, exposed empty pilot stations, generated
+  video, warped stills, outside renderer, narration or added sound.
+
+• Reuse 03’s successful layout approach. Scene building consumed 5.66 of
+  the worker’s 6.83 seconds per moving frame in F556–647. Keep the disc,
+  gliders, balance and Flyer in local coordinates. Pose whole assemblies.
+  Where needed, reuse immutable source geometry and transform groups in
+  bulk by documented methods. Reuse the valley and river across 04/05.
+  Spend close detail along the flight path. Preserve off-camera shadow,
+  occlusion and reflection contributors. Avoid rebuilding static scenery.
+
+• Block with a few cheap views. Before a long run test a few consecutive
+  moving pictures in each materially different shot. Include the incision,
+  fast bank and water shadow. Reuse the tests for cost and quality. Time
+  fixed startup, admission, CPU validation and worker separately. Building
+  and diagnostics are inside the worker. Count overlaps once. Forecast
+  chapter wall time and likely finish from actual motion plus fixed costs.
+  Update Nick briefly at first forecast, material slips and checkpoints.
+  Reassess after each cut. Start 06 only if its forecast fits the available
+  overnight window. If there is no stated deadline, use your judgement
+  on the remaining night and report the estimate. Never rush a weak cut.
+
+• If validation plus worker exceeds 2 seconds per moving picture after
+  startup, treat that as a warning. Aim faster. Allow up to 15 extra
+  minutes for one targeted project-level improvement, then compare the
+  identical frames and settings. If an outlier still threatens hours,
+  isolate it, progress independent shots in this chapter, and report the
+  measured cost and a concrete alternative. No engineering detour.
+
+• Keep 48 samples as the reference. For promising shots compare one cheaper
+  supported setting on the identical native moving frames. At 1× and in
+  crops check reversal, shimmer, judder, blur, vanishing threads, depth,
+  water, moving shadows and feather tips. Use it only where indistinguishable
+  and measurably faster overall. Keep 48 wherever uncertain. Show Nick
+  any visible trade with the minutes saved before adopting it. Meanwhile
+  retain the reference and continue independent work.
+
+• Keep the managed route, validation, resource limits, local space check,
+  GPU sharing and Nick’s priority. Respect actual holds and resume promptly
+  by the supported route when allowed. No extra quiet rules, busy polling,
+  engine or system edits, swaps, bypasses, Git, external actions, spending,
+  uploads or cleanup. Use the last verified unit after interruption. No
+  placeholder frames. Report a real blocker and the exact resume point.
+
+DELIVERY
+
+At each checkpoint verify continuity at normal speed, exact count, frame
+order, protected prefix and reopen path. Join compatible streams by copy.
+Keep earlier checkpoints safe. Recover only affected spans. Keep working
+without waiting for a message once the conditions above are met. If the
+next chapter cannot proceed, leave the latest intact joined cut ready.
+
+Return the latest joined movie and ZIP paths first. One compact private
+review ZIP with 01_Opening.mp4 and 02_Review.txt. Verify it. Keep editable
+sources, clean takes and continuity data locally. No proof reels or full
+alternate drafts. In the short note give the strongest and weakest moments,
+what you directed by hand, last frame and next match, revision and reopen
+paths, actual sampling, UTC start, first main, finish and delivery. Separate
+validation, worker, admission, retries and unknown time from existing logs.
+Tell us which change saved time, on which moving frames and by how much.

@@ -1,0 +1,1359 @@
+A LITTLE FURTHER
+Nick Kieswetter  /  ChatGPT + Codex + ASHEN  /  5,124 frames at 30 fps
+
+I wanted to make a film about the people who taught us to fly without showing a single person. So I gave the first close-up to a piece of thread.
+
+I developed the direction with ChatGPT and took it to Codex in stages. I watched the cuts, gave notes and kept what worked. These are the seven saved production briefs in order, including the restart and the revision. The original stop points and changes of mind are part of the process.
+
+I’ve replaced local folder names with [FILM] and [ASHEN]. Some of our shorter exchanges may be missing. The original prompts refer to my private ASHEN build, earlier takes, artwork and review files. They’re here to read. The source repository also includes the timing sheet and the opening design notes. Spoilers from the first page.
+
+
+────────────────────────────────────────────
+1 / 7     01     The First Millimetre
+────────────────────────────────────────────
+
+A LITTLE FURTHER
+01  /  THE FIRST MILLIMETRE                                      PRIVATE
+Director’s brief for Nick’s Windows Codex                         27 Dec 2026
+
+Make just this one shot. This is our first film trial on Edition 06. You own the
+build, methods, artistic refinement and local testing. Please take it all the
+way to a compact review cut in this session. No other shots yet.
+
+THE PICTURE
+
+A dark line on a drawing casts a shadow. It is a thread. It pulls, and the tip
+of a little wooden wing comes off the paper. For the first time in the film
+we can see daylight under something that was drawn.
+
+I want to feel the exact instant the tip lets go. For the last beat the
+audience should be looking at a stripe of sunlight no wider than a fingernail.
+We will remember that gap when Ingenuity leaves its shadow on Mars.
+
+A single unbroken five-second take. 150 frames numbered 000–149. 1080p30.
+Silent. Build one articulated section of an experimental wing, entering from
+left and tapering to the right, in a pool of late-afternoon window light on
+a sheet of warm ivory laid paper. Use an original workshop study informed by
+Leonardo’s Codex on the Flight of Birds, folio 11 verso. This is an imagined
+working miniature. Preserve the historic distinction in Notes/Sources.md.
+
+READ THE LOOK
+
+After the local starter and checks, open Art/Light_and_finish.png at full size.
+This concept sets the craft, scale, intimacy and light. Improve the rigging.
+The upper silk must reach a lug that moves with the outer member, beyond the
+last active pivot. Give the leather two real attachments and room to flex.
+Leave more space beyond the tip and a larger, unmistakable gap at the end.
+The picture is a visual reference only. Build all hero geometry, light and
+shadows in Ashen. Never project the picture into the shot or move its pixels.
+
+THE TAKE    (frame numbers are editorial targets)
+
+000–016    A nib-thin brown line, a few searching strokes, a pale ghost of red
+           chalk. The first minute filament catches the light almost at once.
+           We think we are looking at ink. No title or establishing shot.
+
+017–042    The line peels clear. A hairline shadow splits from it. One finer
+           pen stroke stays behind. The camera skims right with the separation.
+           A loose fibre on twisted silk tells us what the stroke has become.
+           This first impossible moment is the only magic in the shot.
+
+043–065    Follow the same strand to the first knuckle. Let the viewpoint
+           fall to just above the sheet. Discover the carved walnut, a dark
+           iron pin, the leather and the second joint. The page remains visible.
+           The taper is still resting on its ink mark. The root has support.
+
+066–085    The upper line loses its bow. Light glances across the tightening
+           turns. Stop the camera by frame 078. Both the pull and the point
+           of contact must be readable together. Keep the tip on the paper.
+
+086–095    It resists. The binding beds in. A leather crease changes. Nothing
+           else calls for attention. Especially keep the paper and light still.
+
+096–117    One pull opens the two connected joints. The tip releases late,
+           travels a fraction right and rises. An uninterrupted band of light separates
+           the wood from its own mark. The shadow remains on the paper.
+
+118–149    One very small give under load, then hold. Stay on the gap. Leave
+           a clean tail for the edit. No second flap, flying away or cutaway.
+
+THE STANDARD
+
+Matching The Catch loses this take. Its 01:06–01:14 sequence already gave
+us paper fibres, a spar aligned with its drawing, cord lashings and light
+through cloth. Exceed it in all three respects below. Play the enclosed
+Art/The_Catch_floor.mp4 once normally and again at critical frames. This is
+Nick's original private 66.3–75.3 s excerpt, without sound. Use it only
+for comparison, never in the new shot.
+
+1  Craft. At the next magnification discover where the tool stopped cutting,
+   grain turning into end grain, a peened rim and a satin wear arc around its
+   pin, real thread lay, faint ink feathering into the laid fibres. At normal
+   viewing size the simple shape wins. No catalogue of equally loud scratches.
+2  Force. A single upper pull shortens the available line, seats the binding,
+   takes the load and moves the joint. The rounded point is supported until
+   then. Releasing the connection stops lift. Preserve believable attachment,
+   strain, mechanical limits and release in a second view.
+3  Light. The ink stays put as real occlusion and cast shadow change. Resolve
+   the sliver of light without a painted highlight, a cut, a focus trick or
+   an exposure change. Check the high-res still AND the compressed moving shot.
+
+See Notes/Finish.md for the physical details and the supplied original
+material studies. Notes/Timing.md is an optional blocking reference. Adapt
+the geometry to the installed tools and protect the timing of the consequence.
+Do not claim a physical simulation for art-directed motion.
+
+KEEP OUT
+
+No humans or hands, red passenger, flying bird, whole workshop tour, aerial
+screw, modern objects, stock typography, labels, captions, score, fluttering
+paper, decorative cogs, heavy bloom, sparks, magic dust, fog or flare.
+No new engine, add-ons, external rendering, AI video, photo warps or scene
+plates. Work offline from this packet and authorised local resources.
+
+PROVE THE MOMENT
+
+At the intended camera and a second view displaced about 30 degrees, compare
+F095 grounded, F096 at initial separation, F102 during lift, F117 near peak
+and F135 settled, or the equivalent actual frames. Check at 100% and at
+laptop size. A subpixel first movement is fine. The held gap must be obvious.
+Prove the silk separating from its ink from both views too. If a nicer view
+is needed, revise the shot inside the project. Show the chosen full take.
+
+Give the same upstream pull to a released connection for a matched short
+control. The free end can travel. The load must now stay seated, including
+its contact shadow. Match camera, light, shot time, simulation seed and grade.
+The comparison must exercise the coupling, never just freeze the movie.
+
+Watch silently at speed before submitting. If the drawing, the pull or the
+release is unclear, revise and verify within the same assignment. Preserve
+prior takes. If a requirement hits a genuine engine limit, document the
+smallest reproducible case, save the useful work separately and report it.
+No work outside this one film trial.
+
+RETURN TO NICK
+
+One ZIP with 01_Clean.mp4 first, then 02_Other_Angle.mp4, 03_Release_Test.mp4
+(matched connected and disconnected), a small before/during/after proof
+and the reopening and review notes requested below. Use names close to
+these if the managed route dictates names. Include actual timings, frame
+numbers and weakest frame. Keep all source, rigs and materials editable in
+Nick’s project. Give Nick the pack path and the clean movie path first.
+Do not put spoilers, comparisons or diagnostic overlays in the clean cut.
+
+The following operating instructions apply in full. This shot’s wing and
+disconnected tendon replace the example of a stone and pulley.
+
+———— BEGIN WINDOWS CODEX BRIEF ————
+
+Make one original, editable, private ASHEN shot from the brief above on Nick’s tested Windows laptop. Aim for a silent 4–5 second preview at 1920 × 1080 and 30 fps unless the shot brief specifies otherwise.
+
+1. Open the installed Edition 06 starter first.
+
+[ASHEN]\START_HERE.md
+
+Use its documented launcher, host and installation checks, project creation, verification, rendering and revision workflow. Confirm the candidate actually selected is 04_Private_v006. The reported installation has 1,070 files. If the starter is absent or the identity or verification fails, report the exact obstacle. Do not substitute another engine, repair the installation or use the screening ZIP as a runtime.
+
+2. Create a fresh project and separate outputs outside the installation and Downloads. Check current free space against the local guard. Keep automatic GPU sharing enabled and give Nick priority. Leave private v002, public Core RC6, studios, client work, shared files, defaults, originals and prior evidence untouched. No Git activity, uploads, publication, spending or cleanup.
+
+3. Find suitable techniques through the starter. Check each suggestion against every required effect and exclusion. Narrow the search if it adds unwanted elements or misses a requirement. Record what you chose and why. Keep the artwork, geometry, finish, motion, camera and lighting in the project. If something is unsupported, identify it and keep the usable work separate. No engine modifications.
+
+4. Prove the hardest instant before polishing the whole shot. Use real dimensional geometry, attached surface detail, believable contact and shadows. Check the instant before, at and after the action from the main camera and briefly from another angle. Make one short matched comparison with the driving action disengaged. In the pulley example, the wheel can turn but the disconnected rope must leave the stone grounded. State which motion is hand-directed.
+
+5. Render the clean shot through the documented managed route. Verify the movie and play it at normal speed. After any edit, preserve the previous take and verify the revision again. Keep technical checks separate from artistic judgement.
+
+6. Return one compact private review pack. Put the clean MP4 first, then the alternate view, matched comparison and a short note giving the actual edition, editable project location, how to reopen it, any assistance or workarounds, weakest frame and time spent rendering versus preparation and checks. Keep the engine and private dependencies out of the pack. Leave the project intact for Nick’s review.
+
+———— END WINDOWS CODEX BRIEF ————
+
+
+────────────────────────────────────────────
+2 / 7     02     The Last Rib
+────────────────────────────────────────────
+
+A LITTLE FURTHER    /    02    THE LAST RIB
+Private direction for Nick’s Windows Codex    ·    ASHEN 04 Edition 06
+
+Protect 01 E13 as our chosen opening. Make the next 10.900 seconds of the
+film and return the joined 15.900-second opening for review. You own the
+build, art, refinement and checks on the laptop. Work through to a finished
+private review in this session. Stop before animating the aerial screw.
+
+THE IMAGE I WANT US TO REMEMBER
+
+A second shadow crosses the drawing. Then another. For one delicious moment
+we see a whole wing moving across the paper before we have seen it in the air.
+
+We pull back past the last walnut joint. A fan of tapered ribs opens into
+the window light. We can suddenly see through the linen. A fine dark line
+trapped between two layers of the hem is the same silk that seemed to be
+ink five seconds ago. The wing takes one stroke. It cannot leave the bench.
+Across the desk, a loose leaf does.
+
+01  /  WHAT TO KEEP
+
+The first miracle is there at about F025. The gold strand, the fine mark
+and the soft shadow are three different things. At F102–117 the wood lifts,
+the drawing stays behind and the shadow opens away from it. Preserve both.
+Keep the main view, the resistance and the full five seconds. Leave F038
+alone. Through roughly F043–060 the silk is easier to follow than its guide.
+In 02 let us see one connection take the load cleanly as we pass it.
+Do not spend this task polishing or re-rendering 01.
+
+02  /  THE CUT AT FIVE SECONDS
+
+Look at E13 F038–060 before designing the pullback. We have already seen
+the squared end, the little support and clear desk around them. A large
+linen wing cannot suddenly have been attached to that exposed end all along.
+
+Use a deliberate match cut. The first shot is the articulated study on its
+stand. The next is the same design installed as the outermost moving finger
+of the complete working model. Reuse the actual E13 tip assembly, including
+its two pins, leather, peculiarities of the binding and lifted pose. Match
+the point about four fifths across the screen, the gap, the light direction
+and the inclination of the wood. Shift the viewing angle enough to make a
+beautiful new shot. Move from the first few frames. The eye stays on the tip.
+
+Now the inboard joint belongs to a real spar. Let us see how. Keep the
+miniature's full span believable on this desk. No disappearing pedestal,
+growing wood, sudden cloth over the naked point or second copy of the rig
+sitting beside it. The change of shot takes us from study to working model.
+Judge the cut on the joined movie. No dissolve or hidden black frame.
+
+TIMING    ·    global frames, 30 fps, ranges include both ends
+
+F000–149    Existing E13 clean. Keep all 150 frames intact.
+F150–324    175 new frames. Film 05.000 to 10.833. Music 24.000 to 29.833.
+F325–476    152 new frames. Film 10.833 to 15.900. Music 29.833 to 34.900.
+F477        Belongs to the next assignment. Do not render it into this cut.
+
+F150–195    Take our eye inwards from that raised point. One more line
+            straightens. See it bear on a guide and rotate the next member.
+            Let a neighbouring rib’s shadow arrive on the paper ahead of
+            the rib itself. Keep the moving connection legible at speed.
+
+F196–265    Ease back and rise in a shallow arc. The shadows open across
+            the pen studies. The wood comes between us and the window.
+            Let one panel of linen take tension from corner to corner.
+            A slack diagonal crease travels out of it. A second layer of
+            hem stays darker. Let the fabric give us scale.
+
+F266–324    Give us the whole, unmistakable silhouette of ONE beautiful,
+            asymmetric, bat-like experimental wing poised on its support.
+            Root, framed leading edge, fanned ribs, changing panel depths,
+            fine trailing edge. Show the old point at the extremity.
+            Hold the composition long enough to understand it. The last
+            little load still travels through the cloth. The nearby leaf
+            is visible, quiet and easily overlooked.
+
+F325–390    One decisive downstroke. The root remains mounted. The spar
+            leads, the cloth cups the air, the trailing edge follows.
+            Let the shadow race out over the bench. Resist the urge to
+            shake the camera. Make the force come from the wing itself.
+
+F391–476    Stay close enough to see the air arrive. A separate, thin
+            loose leaf has a slightly curled edge in the path of the wake.
+            The corner catches first, a diagonal buckle runs through the
+            sheet, then the rest rolls over its far edge. Follow it down
+            to the drawing uncovered beneath it. Keep the wing's support
+            and the page it stands on firmly planted. No page moves before
+            the stroke can reach it. No repeated beat or decorative breeze.
+
+            End close enough to recognise the ink spiral of the aerial
+            screw and see where its rim will start to rise in shot 03.
+            Leave the spiral entirely on paper. Let the last moving shadow
+            retreat from that line. Avoid an extra pause on the drawing.
+
+Adjust the internal beats for grace and causality. Keep F150, F325 and
+F477 as editorial boundaries. The sheet may respond earlier within the
+stroke if the geometry demands it. F325 begins the beat. Keep the force
+and the first response together in at least one composition. One motivated
+cut into the page turn is available once the connection is unmistakable.
+
+FINISH
+
+Review the existing 01 art and source notes and the supplied The Catch
+extract if available locally. The old wing had luminous fabric and a superb
+silhouette. To exceed it I want to see where force goes in the fabric.
+The closer we get, the more detail we discover.
+
+Let a small hand-cut facet break the even polished edge of a new rib.
+Show where the binding has bitten into wood, the change from end grain
+to long grain, a stitch that draws the hem in, doubled cloth dark against
+light, and one short stray fibre caught in the stitching. Give the linen
+a fine, stable weave at this scale. Avoid a uniform orange glow and any
+shimmer in motion. New ribs belong to the same maker as E13, with small
+differences in taper and joinery. Keep the background subordinate.
+
+The wing and airborne leaf are our own imagined workshop experiment.
+Keep the wing study informed by Codex on the Flight of Birds, f. 11v.
+The aerial screw belongs on a different sheet, informed by Manuscript B,
+f. 83v. See Notes/Sources.md. Use an original drawn study. No invented
+handwriting or claim that this apparatus survives or worked historically.
+
+No people, hands, captions, voice, score in the render, extra inventions,
+shop tour, magic particles or cutaway to the sky. Build proper dimensional
+geometry, mapped materials, changing occlusion and cast shadows in ASHEN.
+No projected beauty plates, AI video, picture warps or outside renderer.
+Use the authorised local material. The film will be scored separately.
+
+WORKING ROUTE
+
+Read the installed starter first and confirm 04_Private_v006.
+[ASHEN]\START_HERE.md
+
+Use PowerShell 7 and the documented checks. Read OPEN.md and the existing
+Edits\E13\FIRST_USE.md. Reopen and verify the protected take.
+
+Set-Location -LiteralPath '[FILM]\01'
+& .\Studio\manage.ps1 verify E13
+
+Use the starter’s documented separate project or new revision workflow.
+Preserve E13, prior evidence, all originals and other work. Use separate
+outputs outside the installation and Downloads. Keep all new artwork,
+geometry, rigging, cameras, animation and light editable. Check free space,
+keep GPU sharing on with Nick first, and use the managed route including
+its chapter option where appropriate. No engine changes, Git activity,
+external transfers, publication, spending or clean-up. If identity or
+verification fails, report the exact blocker. Keep good work separate
+if an effect exposes a genuine engine limit. Do not substitute a runtime.
+
+Prove the join, silhouette, transmitted light and first page curl cheaply
+before committing to the full render. Check that the page does not pass
+through the wood. Link its response to the stroke. Hand-direction is fine.
+For a short comparison, run the same camera and clock with the stroke
+disengaged. The loose leaf must stay down. State what is animated by hand
+and how the response is driven. No claim of simulated aerodynamics.
+
+Play the joined cut silently at 1x at laptop size. Can you track the point
+into the wing? Does the shadow give you a fraction of a second's head start?
+Did the wing turn that page? If any answer is unclear, refine within 02.
+Check moving close detail at full resolution too. Preserve earlier takes.
+
+RETURN ONE COMPACT PRIVATE DIRECTOR ZIP
+
+01_Opening.mp4     Clean E13 + 02, 1920 × 1080, 30 fps, 477 frames, silent.
+02_The_Last_Rib.mp4   Just the new 327 frames, ready for editing.
+03_Proof            Brief alternate view and short matched stroke comparison.
+04_Review.txt       Edition, revision, paths, reopen and verify commands,
+                    actual beat frames, weakest moment, manual work,
+                    limitations and render time versus prep and checks.
+
+Keep the clean films free of overlays. Verify playback, count and duration,
+with no lost or doubled frame at the join. Keep project sources and private
+dependencies on Nick’s machine. Give Nick the pack path and joined movie
+path first. End the task here for director review.
+
+
+────────────────────────────────────────────
+3 / 7     03     The Turn
+────────────────────────────────────────────
+
+A LITTLE FURTHER    /    03    THE TURN
+Private direction for Nick’s Windows Codex    ·    ASHEN 04 Edition 06
+
+Protect 01 E13 and 02 E17. Make the next 5.700 seconds only.
+F477–647 inclusive, 171 new frames, 1920 × 1080 at 30 fps.
+The joined opening ends at F648 exclusive, 00:21:18 at 30 fps, 21.600 s.
+Music source 34.900 to 40.600 s. Render silent. Nick’s film chat scores it.
+
+The film now has two lovely discoveries. A drawn line can lift something.
+A wing trapped on a bench can turn a page. This time we are going to
+feel absolutely certain that the machine will take off.
+
+The camera is the only thing that leaves the ground.
+
+THE SHOT
+
+Begin with the actual final paper, ink, light and lens of E17. Inspect
+F452–476. The new drawing has a long lower lip pointing right, a hatched
+helix, a central shaft and a spoked base. Preserve the smaller studies.
+Carry any residual camera movement across the join. No establishing pause.
+
+F477–509    A line learns to cast a shadow again. Start at the lower right
+            lip of the ink spiral. The line catches a tiny stitch of light.
+            The curved edge rises just enough to discover that the dark
+            hatching has become the shadows of fine ribs behind linen.
+            Keep the actual ink beneath. Match the drawing from this camera.
+            Give the construction depth as the camera leaves that viewpoint.
+
+F510–555    Follow the outer seam as it winds up around the centre. Reveal
+            a finished miniature, with tapered wood, laced linen stretched
+            over delicate ribs and a genuinely supported shaft. Let the
+            changing perspective explain how a spiral can occupy that
+            flat drawing. No shower of pieces. If the drawing needs a
+            transition, use the real moving cloth edge to hide a clean cut.
+
+F556–605    Give us a clear, nearly complete silhouette against the dark
+            workshop. A taut cord pays off its little drum and the screw
+            gathers speed. The seam goes by once close enough to read.
+            Hold one stationary foot against its mark on the sheet while
+            the rotor moves. Let its shadow travel across the drawing.
+            The grounded base must be unmistakable. Avoid a hover or bounce.
+
+F606–647    Skim the turning linen rim and dive with its shadow to the
+            circular wooden lip of the rotating hub above the fixed foot.
+            The curve fills the image. End with an unmistakable moving
+            arc, a glancing highlight and a legible direction of travel.
+            We cut on the next musical impact to the edge of an engraved
+            silver disc. Save the last framing, radius, centre, screen
+            direction and speed for that match. No silver in this task.
+
+Internal timings can move. The endpoints are fixed. Keep the axis true,
+the connection of ribs to cloth credible and the spinning profile readable
+at 30 fps. Check for apparent reversal or flicker. One seam pulled into a
+small pucker by one stitch is worth a hundred decorative scratches. At
+normal size the screw must read instantly. Closer in, reward curiosity.
+
+This is our imagined model inspired by the separate Manuscript B, f. 83v
+study. The tabletop drive is our invention. Use E17’s drawing and project
+materials. Keep the later model historically distinct in production notes.
+No people, hands, lettering, narration, effects particles or added music.
+Use original dimensional ASHEN geometry, real parallax and attached detail.
+No projected beauty plates, AI video or outside renderer.
+
+WORK FASTER WHERE THE AUDIENCE WILL NEVER SEE THE DIFFERENCE
+
+Our engineering review of E17 is separate. Do not repeat it. If its timings
+are already available, apply relevant preview advice. No investigation,
+instrumentation project or engine edits in this assignment.
+
+1   Reuse the E17 set, drawing, lens, light, wood, iron, thread and linen
+    wherever suitable. Spend the design time on the spiral, its drive and
+    the camera. Keep the previous work sealed. Start a fresh editable 03.
+
+2   Use a small set of rough frames for the join, first separation, full
+    silhouette, anchored base and exit curve. Use the cheapest documented
+    draft settings that can answer each question. When motion needs a
+    check, test just the affected stretch at low cost. If draft controls
+    are limited, preview fewer frames. Full resolution for a few critical
+    frames. Test the fastest turn at final sampling before the main run.
+    Inspect the moving seam, contact and last arc. No full preview movie
+    by default. Each extra test needs a specific visible uncertainty.
+
+3   Aim to start the main pass within two hours of active production if
+    the picture is ready. This is a planning target. If it slips, give
+    Nick a short update with the visible issue, next fix and revised ETA.
+    Carry on without waiting for routine approvals. Avoid endless variants.
+    If a large retry looks necessary, preserve the good take and isolate
+    the actual fault before spending another full pass.
+
+4   Keep final 1080p30, E17’s 48 shutter/aperture samples per frame,
+    managed validation, verification and restart integrity. No reduction
+    in final quality. One final main camera. No extra proof films, long
+    alternate takes, disengaged animation or separate technical report.
+    Use a few draft stills privately if a second view resolves a question.
+
+5   Give Nick the joined film as soon as the picture passes. Review at
+    normal speed. Check both the F476/F477 transition and the final
+    motion. Reuse the first 477 approved frames without rendering them
+    again. Join without video re-encoding where compatible. Keep the new
+    shot editable and its clean render available locally. One compact ZIP
+    containing 01_Opening.mp4 and a brief 02_Review.txt is enough.
+    No separate copies for me to download.
+
+In the note include the version and reopen path, weakest moment, what was
+directed by hand, final arc geometry and any limitation. Give the UTC start,
+first main launch, main finish and delivery. From existing records only,
+separate draft and final CPU validation, render worker time, admission and
+unexplained time. Count any overlaps once. If unknown, say so.
+
+WINDOWS
+
+Read the installed starter and confirm the selected private edition.
+[ASHEN]\START_HERE.md
+
+Read the project OPEN.md and Edits\E17\FIRST_USE.md. In PowerShell 7
+use the managed route to verify the protected source.
+
+Set-Location -LiteralPath '[FILM]\02'
+& .\Studio\manage.ps1 verify E17
+
+Use the documented separate project or revision route, local space check,
+automatic GPU sharing, Nick’s priority and installed resource safeguards.
+No additional discretionary quiet thresholds or sleeps. After an actual
+yield use the supported continuation promptly when permitted. Keep the
+last good checkpoint. Respect holds and real resource limits. Report a
+persistent blocker with the last good frame and exact reason. No busy loop.
+No changes to installation, other projects, original assets or sealed takes.
+No Git, uploads, publication, spending or cleanup. Keep the private runtime
+and dependencies out of the pack. Return the ZIP and joined movie paths first.
+
+
+────────────────────────────────────────────
+4 / 7     03     Resume The Turn
+────────────────────────────────────────────
+
+A LITTLE FURTHER   /   TASK 03   /   THE TURN
+Competition production direction from Nick
+
+Resume Task 03 now from your last safe point. The E17 read-only audit is complete. This replaces the proposed performance investigation. Keep the original Task 03 creative brief, delivery, safeguards and authority. Preserve work already done. If a main pass is underway or sealed, retain it. No new E17 runs, engine investigation or separate report.
+
+MAKE THE CAMERA FLY. KEEP THE FOOT PLANTED.
+
+E17 spent 1h 36m 50s building scenes inside the worker. The opportunity in this shot is that the screw can turn without changing its shape. Use the following approach within the documented private Edition 06 project interface.
+
+• Carry E17’s actual paper, ink, light, lens and surface detail across F476/477. Keep the set, drawing and fixed foot static wherever physically appropriate. Avoid dragging the whole animated wing and page rig through every exposure. Retain anything that still affects shadows, reflections, transmission or the join.
+
+• Design the helix, ribs, stitching and drum in local coordinates. Wherever supported, prepare their fixed geometry once and animate the assembly by its pose about a true axis. Preserve grain, lacing, the little pucker and real moving shadows. Limit deformation to what actually changes shape, such as the emerging edge and paying-out cord. Camera movement alone should not require remaking the model.
+
+• If separate transforms are unavailable, reuse immutable project geometry and apply the supported transforms to the moving groups in bulk where possible. Keep each sample independent. No stale arrays, frozen movement, substituted plates or skipped checks. Use only supported project techniques. Leave the engine and installed settings untouched.
+
+CATCH A SLOW SHOT EARLY
+
+Use the original brief’s planned tests. Check the join, first separation, loaded cord, grounded silhouette and final wooden arc cheaply. Use the shortest useful consecutive run through the fastest rotation at final quality. Check apparent reversal, seam flicker and stable contact at speed. No extra preview film.
+
+From those existing receipts, separate validation, worker and admission. Look at scene build and diagnostics where recorded. Separate fixed launch cost from moving-frame cost. Ignore the clipped GPU counter. Estimate the main pass using the actual motion, with uncertainty for untested parts. Opus managed roughly 0.14 seconds per rendered picture including encoding across different shots. Treat that as an ambition, never a promised time.
+
+If the moving frames still take seconds apiece, make one focused project-level improvement to the largest measured cost. Spend at most 15 extra minutes on performance work. Recheck the affected motion with identical settings. Keep the faster version only if it preserves the image and movement. If the cost remains high, give Nick the measured rate, likely finish and limiting stage. Continue autonomously on the fastest verified route that meets the picture brief. No further audit loop.
+
+FINISH THE FILM
+
+Keep F477–647 inclusive, 171 new frames at 1080p30, all 48 final shutter/aperture positions, full validation, verification, recovery, GPU sharing and Nick’s priority. Honour the original timing and update instructions. No extra holds, engine swaps, changes to protected work, external actions or cleanup.
+
+Reuse the first 477 sealed frames. Check the join and final arc at normal speed. Preserve the match into the next shot. Return the silent 21.600-second opening and original compact review ZIP as specified. Add the measured moving-frame cost and any remaining limitation to the existing note. No additional deliverables.
+
+
+────────────────────────────────────────────
+5 / 7     04–06     From Silver to Open Air
+────────────────────────────────────────────
+
+A LITTLE FURTHER   /   04   FROM SILVER TO OPEN AIR
+Nick’s overnight direction for Windows Codex   ·   Private ASHEN 04 Edition 06
+
+03 E04 is accepted. Leave it exactly as it is, including the fast pass.
+For twenty seconds we’ve watched things strain to leave a desk. Now I want
+the audience to feel the first real drop beneath their feet.
+
+Make 04 in full. Check it, save a playable joined cut and give Nick its
+local path. Continue straight into 05 if 04 passes. Do the same for 06
+only if 05 passes and the measured costs make a third chapter viable.
+Two complete chapters are the aim. The third is a bonus. Work serially.
+No pause for routine replies. Each chapter stays independently editable
+and subject to morning review. Stop before 07. Never spend the night
+polishing a single test or building the rest of the film.
+
+All frame numbers are global, zero-based and inclusive. Silent 1920 × 1080,
+30 fps. Both current music edits agree here. Source seconds = 19 + F/30.
+Use the action cues below even if you have no audio. Director adds music.
+
+              New pictures       Joined pictures     End, exclusive
+04    F648–1254      607              1,255             41.833 s
+05   F1255–1860      606              1,861             62.033 s
+06   F1861–2541      681              2,542             84.733 s
+
+START FROM THE ACTUAL EXIT
+
+Read the installed starter, project OPEN.md and Edits\E04\FIRST_USE.md.
+[ASHEN]\START_HERE.md
+PowerShell 7
+Set-Location -LiteralPath '[FILM]\03'
+& .\Studio\manage.ps1 verify E04
+
+Use the documented fresh project or revision route for each chapter.
+Protect 01 E13, 02 E17 and 03 E04. Use the verified joined E04 opening
+through F647, including the two wall repairs. Masters\03_The_Turn.mp4
+contains the new shot alone. Check Evidence\Main03-match.json and look
+at F635–647 moving. Do not rebuild, grade or render the approved prefix.
+
+04    FROM SILVER TO OPEN AIR    /    source 40.600–60.833 s
+
+F648–799    CUT ON THE BLOW. The moving wood becomes the edge of George
+Cayley’s silver disc. I want to recognise the change of material a moment
+before I realise we’ve changed centuries. No flash, dissolve or pause.
+
+F647 reference in 1920 × 1080 pixels from top left
+  Projected axis (2282.1, 188.3). Ellipse centre (2387.7, 313.6).
+  Semiaxes 1930.1 × 450.7. Tilt 2.91° clockwise.
+  At (960, 548.1) the local radius of curvature is 2857.6,
+  local centre (1796.5, −2184.3). These centres serve different purposes.
+  Wood radius 7.92 mm, 14.21 mm above paper. Field width 6.809 mm.
+  Elevation 16.70°, paper yaw 5.09°. Spin 5.443° per picture.
+  F646 to F647 surface travel including camera is (−117.4, −23.3) px.
+
+Advance the motion one frame through the cut. Carry the same tangent,
+curvature, light and blur. A fine nick in the silver can take over from
+the passing brass fixing. The strongest light runs along the upper bevel
+from left of centre to a bright patch just right of centre. Follow the
+actual glint separately. The wood moves through that light. Sliding the
+entire circle and its reflection left by 117 pixels would spoil the cut.
+
+Let the rotation ease and reveal the machine face of a small, hand-cut
+25.4 mm disc. Give us time to read the broad arched sail, the narrow
+boat-like cradle facing right, fine hatching at the leftward tail and
+the small sloping 1799 below right. Draw it afresh. Avoid the reverse
+force diagram, coin lettering, portrait and milled edge. One lifted burr
+with a tiny shadow will tell us more than a coating of scratches.
+
+F800–950    Follow the upper arched incision. A curl of silver briefly
+steals the light. Slip behind the lip of the cut. Its dark underside is
+now a timber leading edge. The fine marks resolve into ribs and lacing
+at the same angle. Close enough to see the thread bite into the cloth.
+Use real occlusion to hide a cut if useful. Let a broad area below us
+still read as silver. This is an imagined flight inside his design.
+
+F951–1102   Keep the leading edge exactly where the eye expects it.
+One last hairline catches white sunlight. It bends round a stand of
+willows. It’s a river. It was already there.
+
+On the low hit near F956 let a nearby hedge whip beneath us while a far
+ridge barely moves. First cool light from open sky. Suddenly there is an
+entire English valley beneath that edge. Let us feel the height before
+we bank. Uneven fields divided by old hedges, gaps at gates, pollards on
+the water, a little cluster of warm roofs and long oblique shadows.
+Compose a route off a high valley lip. Keep a sense of forward speed.
+
+F1103–1254  Bank on the attack. For the first part, stay with the outer
+wing and let the valley roll. Follow the falling land, then let the
+camera pick up the shadow if needed to get close to the river credibly.
+A gust wrinkles a dark lane into the reflected sky just ahead of us.
+Our shadow crosses gravel in clear shallows and reaches reflected blue.
+Keep the bed, moving water, reflection and shadow distinct. Leave one
+wingspan of clear water beside it. Save the sun, camera and glider poses,
+velocities, shadow path and water phase. No hint of the bird until F1255.
+
+Check in motion. Can you feel the wood continue through the silver cut?
+Do you discover the river yourself? Does your stomach know how high we
+are? Can you follow the one shadow? Repair a failed join locally. Save
+the 1,255-frame checkpoint before opening the next chapter.
+
+05    THE SECOND SHADOW    /    only after 04 passes
+
+F1255–1405  A second shadow draws level. One wingtip opens into separate
+feathers and corrects its bank before the machine does. Now find the
+white stork above it. Long neck straight out, legs trailing, black flight
+feathers carrying the load. Let the outer primaries separate unequally.
+A small adjustment of one wrist is enough. Stay in the same light and
+weather. Give the bird a real articulated body. Never flap to the beat.
+
+F1406–1556  Carry that fan into a drawn study of the wing on paper.
+Follow one curved line into a rib of Otto Lilienthal’s folding glider.
+A last bay opens, a stay comes taut and a diagonal wrinkle pulls out of
+the cotton. Preserve the particular curved rails, radiating ribs, cloth
+panels and tail of the Normal-Segelapparat. Move the rigid pieces by
+their joints. Confine deformation to the cloth that takes the load.
+
+F1557–1708  On the heavy attack go over the brow of a grass hill tight
+to the outer wing. The slope falls away faster than we do. Let seed
+heads skim past, then see the shadow separate from them. Frame out the
+pilot station throughout. Keep the difference between a bird’s flexible
+tip and a loaded fabric wing clear.
+
+F1709–1860  Come low again. Let a single amber stem bend in the passing
+air, rebound and catch the sun. Carry its fine bright edge, angle and
+movement into the wire of a small balance. Save the match and motion.
+Check that the shadow tells us it is alive before we see the bird.
+Save the 1,861-frame checkpoint before deciding whether to start 06.
+
+06    THE FIRST ATTEMPT    /    only after 05 passes and time permits
+
+F1861–2011  The bright wire quivers inside the Wrights’ wind tunnel.
+Show a small metal test section on a delicate working balance. Give the
+air a visible consequence in the linkage. Keep the changes small enough
+to feel like measurement. Reuse the assembly for the next test.
+
+F2012–2162  A matched change of section. This time the pointer passes
+the previous witness mark. Let the curve we have just chosen fill the
+lens and find the same section drawn full size on brown paper.
+
+F2163–2276  The grain of the paper turns to sand. A ruled pencil line
+becomes the downhill launch rail at Kill Devil Hills. Keep the date
+‘14 December 1903’ small, quiet and separately editable. Build the
+Flyer’s actual structure, forward elevator, rigging, fabric bays, drive
+and twin propellers. Read the machine from its left outer wing. Use the
+wing and perspective to keep the pilot position entirely out of view.
+
+F2277–2361  Accelerate downhill. Keep the sand, rail and shadow readable
+as fixed references. Establish a memorable outboard view for the return.
+Record the exact rig, lens, speed, clearances and a recognisable marker.
+
+F2362–2466  Exactly 105 consecutive pictures clear of the ground. One
+unbroken view. For a moment we believe it. The nose comes up too early,
+forward speed bleeds away, the left wing drops. Keep contact out of
+F2466. We will revisit this view for 360 uninterrupted pictures later.
+
+F2467–2532  Left wing strikes first at F2467. The skid breaks. A little
+sand jumps and one wire is still trembling when everything else stops.
+Resist spectacle. Keep the damaged parts and exact camera for the repair.
+
+F2533–2541  Nine intentional frames of near black as the music falls
+away. End there. Save the 2,542-frame checkpoint. No repair or success yet.
+
+Design references if already to hand in the project
+Cayley • Science Museum Group co29509 and Ackroyd, Cayley 250th, Fig. 5 left.
+Lilienthal • Otto Lilienthal Museum and Deutsches Museum, Normal-Segelapparat.
+Wrights • NPS Historical Handbook 34 and Wright Brothers National Memorial.
+Keep the drawings original. No research or downloads required to start.
+
+HOW TO GET THERE OVERNIGHT
+
+• Stay in Nick’s full private ASHEN. The Catch is the floor. Use original
+  artwork bound to dimensional geometry, with relief and surface response
+  appropriate to scale. The closer we get, the more we discover. No people,
+  hands, silhouettes of people, exposed empty pilot stations, generated
+  video, warped stills, outside renderer, narration or added sound.
+
+• Reuse 03’s successful layout approach. Scene building consumed 5.66 of
+  the worker’s 6.83 seconds per moving frame in F556–647. Keep the disc,
+  gliders, balance and Flyer in local coordinates. Pose whole assemblies.
+  Where needed, reuse immutable source geometry and transform groups in
+  bulk by documented methods. Reuse the valley and river across 04/05.
+  Spend close detail along the flight path. Preserve off-camera shadow,
+  occlusion and reflection contributors. Avoid rebuilding static scenery.
+
+• Block with a few cheap views. Before a long run test a few consecutive
+  moving pictures in each materially different shot. Include the incision,
+  fast bank and water shadow. Reuse the tests for cost and quality. Time
+  fixed startup, admission, CPU validation and worker separately. Building
+  and diagnostics are inside the worker. Count overlaps once. Forecast
+  chapter wall time and likely finish from actual motion plus fixed costs.
+  Update Nick briefly at first forecast, material slips and checkpoints.
+  Reassess after each cut. Start 06 only if its forecast fits the available
+  overnight window. If there is no stated deadline, use your judgement
+  on the remaining night and report the estimate. Never rush a weak cut.
+
+• If validation plus worker exceeds 2 seconds per moving picture after
+  startup, treat that as a warning. Aim faster. Allow up to 15 extra
+  minutes for one targeted project-level improvement, then compare the
+  identical frames and settings. If an outlier still threatens hours,
+  isolate it, progress independent shots in this chapter, and report the
+  measured cost and a concrete alternative. No engineering detour.
+
+• Keep 48 samples as the reference. For promising shots compare one cheaper
+  supported setting on the identical native moving frames. At 1× and in
+  crops check reversal, shimmer, judder, blur, vanishing threads, depth,
+  water, moving shadows and feather tips. Use it only where indistinguishable
+  and measurably faster overall. Keep 48 wherever uncertain. Show Nick
+  any visible trade with the minutes saved before adopting it. Meanwhile
+  retain the reference and continue independent work.
+
+• Keep the managed route, validation, resource limits, local space check,
+  GPU sharing and Nick’s priority. Respect actual holds and resume promptly
+  by the supported route when allowed. No extra quiet rules, busy polling,
+  engine or system edits, swaps, bypasses, Git, external actions, spending,
+  uploads or cleanup. Use the last verified unit after interruption. No
+  placeholder frames. Report a real blocker and the exact resume point.
+
+DELIVERY
+
+At each checkpoint verify continuity at normal speed, exact count, frame
+order, protected prefix and reopen path. Join compatible streams by copy.
+Keep earlier checkpoints safe. Recover only affected spans. Keep working
+without waiting for a message once the conditions above are met. If the
+next chapter cannot proceed, leave the latest intact joined cut ready.
+
+Return the latest joined movie and ZIP paths first. One compact private
+review ZIP with 01_Opening.mp4 and 02_Review.txt. Verify it. Keep editable
+sources, clean takes and continuity data locally. No proof reels or full
+alternate drafts. In the short note give the strongest and weakest moments,
+what you directed by hand, last frame and next match, revision and reopen
+paths, actual sampling, UTC start, first main, finish and delivery. Separate
+validation, worker, admission, retries and unknown time from existing logs.
+Tell us which change saved time, on which moving frames and by how much.
+
+
+────────────────────────────────────────────
+6 / 7     04–06     The ground beneath them
+────────────────────────────────────────────
+
+A LITTLE FURTHER    /    04–06    /    DIRECTOR’S REVISION 01
+Private Windows production for Nick    •    ASHEN 04 Private Edition 06
+
+Keep working in the same production session. Execute this revision through
+F2541. Keep 07 as a handover only. One continuous review. No routine stops.
+
+The moment the stork’s black feathers become ink is the bar for this pass.
+The other one is the amber stem turning into the balance wire. Protect both.
+The mechanical detail is wonderful. We need the earth beneath these
+machines to tell us as much about the people who made them.
+
+Keep the total at 2,542 pictures, silent 1920 × 1080, 30 fps, 84.733 s.
+Global frame numbers below are zero-based, inclusive. Source score starts
+at 19.000 s. No music or sound in your render. Director will score it.
+
+REOPEN THE RIGHT TAKES
+
+Read the installed starter and the three project OPEN.md files.
+[ASHEN]\START_HERE.md
+[FILM]
+
+04   E04 silver / E12 valley
+05   E16 entry / E04 stork / E07 drawing / E10 hill / E15 stem
+06   E05 balance / E06 section / E09 paper / E14 Flyer
+
+Use 05\Delivery\Waterline for the corrected join and the actual assembled
+04–06 review as the comparison. Check 06\Evidence\ReturnView.json and
+FirstContact.json. The editable date is in 06\Studio\inscriptionC.py.
+Verify these sources by the installed managed route. Use fresh editable
+revisions. Preserve the old cuts, recovery data and all approved work.
+01 E13, 02 E17 and 03 E04 through F647 are locked. Copy unchanged.
+
+Work only on affected shots. Let source visibility determine exact patch
+boundaries. Keep the timing, camera intent and admired elements. When a
+background changes under a hero object, preserve its actual rig, motion,
+occlusion, shadow and exposure. Re-render the affected scene as needed.
+
+1    CAYLEY’S DISC AND THE CUT    /    04 E04 to E12
+
+At F744 the whole disc is beautiful. Under it the little regular checks
+run right across the tan surface. The straight edge on the left and the
+flat brown strip beyond it make the whole desk look like a sample card.
+
+Give it a warm, handmade sheet on the workshop table. Start with the
+successful paper and wood from the opening. Scale the fibres to a 25.4 mm
+disc. A few long irregular rag fibres, soft changes in thickness, a slight
+tooth catching light, tiny flattened high points where the metal rests.
+Break the paper edge delicately and put real grain in the exposed wood.
+Ground the disc with tight contact and a softer penumbra beyond it. Keep
+the sun direction and the clean silver. Avoid an all-over grid, uniform
+noise, theatrical stains and invented writing. Check first at normal size.
+
+Protect the wonderful wood-to-silver match F647/648 and the engraving.
+At F854/855 a fully formed knot appears in the middle of an empty bevel.
+Keep the knot. Let the incoming crossing cord follow a visible engraved
+stroke, or pass the cut behind the raised lip and reveal the knot with
+the travelling camera a few pictures later. Keep the glint and contour
+continuous. Repair only the small window that needs it.
+
+2    THE FIRST REAL HEIGHT    /    04 E12 into 05 E16 and E04
+
+Keep the white scratch in the silver, the first cool light, the bank and
+the two shadow performances. The reveal at F951 works. It is what we find
+in the following seconds that has to improve. The first test is F1068.
+Look behind the wing. Would an audience believe a whole village lives
+there, even with the wing out of view?
+
+At 33–37 seconds too many crowns are closed, faceted green lumps. Several
+hedges look like rows of the same tree in miniature. Break the silhouettes
+from the inside. Build a handful of unmistakable near trees with uneven
+forks, a few exposed limbs, airy gaps, leaf clusters in light and shadow,
+and crowns shaped by wind and space. Put leaning pollards at one water
+bend, a heavier broad oak inland and a broken thorn hedge around the field.
+Give them different ages and habits. Keep the far ridge quiet and hazy.
+
+Let variations in the fields tell us how they are used. A grazed slope, a
+hay field with faint directional cuts, a worn gap at a gate leading to the
+lane. Give the closest farm a yard, interrupted roof lines, a chimney,
+recessed windows and eaves casting a narrow shadow. Lose the identical
+red roof blocks. Spend detail on what comes near the lens. Keep the view
+open. The eye should still go to the river.
+
+At F1147–1175 investigate the fine diagonal yellow line running through
+the field beneath the glider. If it is a seam or stray primitive, repair
+it. If a real wire, give it a legible attachment and correct depth.
+
+At 38–44 seconds replace the even bright ripples and scalloped brown
+border. Shape one particular reach of moving water. On the inside bend,
+a tapering gravel tongue visible through shallow water. Opposite, a darker
+cut bank with exposed roots and a broken reflection. Let the current slide
+round the point. Smaller ripples in shelter. Let a gust roughen one strip
+ahead of the shadow. Preserve a ribbon of silver seen from high up.
+
+Use the most convincing available private ASHEN river work as a benchmark,
+including the valley flight from The Boy Who Couldn’t if locally available.
+Reuse proven project artwork or methods where compatible. Keep current,
+sun, water phase and world coordinates continuous through Waterline. Let
+the moving shadow interrupt the light on the water with some reflected
+sky still present. Avoid a solid silhouette apparently painted on top.
+The stork’s fingers must read immediately against the river. At F1313–1323
+the near tree briefly swallows the bird’s shadow. Open a natural gap or
+shift that crown to keep the bank legible. Retain the passing foreground.
+
+Protect the bird’s timing, long neck, legs, bank and primary feather fan.
+At F1405/1406 keep the hard cut to the drawing exactly where it is. If
+re-rendering the bird anyway, soften the stepped white feather ends with
+a few more individual overlaps. Leave the black outline registered.
+Keep the ink study, unfolding glider and seed head. On the later hillside
+only carry the new foliage through where the old solid tree shapes intrude
+behind that stem. Preserve the shallow focus and the F1860/1861 match.
+
+3    KILL DEVIL HILLS    /    06 E09 and E14
+
+Retain the balance, the pointer crossing red and the drawn rib. The date
+gets very small and moves away. Give ‘14 December 1903’ slightly more
+weight and a readable interval in the existing move. Keep it ink on the
+drawing. Keep the lovely graphite-to-rail transition. No extra caption.
+
+The Wrights’ photographs solve the sand. The ground carries the effort
+it took to get that machine up the hill. Make this the human presence
+in the film. No visible people, hands, shadows of people or empty station.
+
+At the rail, a few overlapping runs of worn boot impressions, two uneven
+drag marks and sand heaped against a support. Let a heel cut through an
+older trail. Give the marks depth and direction. Fade them into untouched
+sand away from the work. Across the slope make wind combs that change
+spacing, die out in a hollow and break around a ridge. Keep smooth patches.
+Use actual relief and low grazing shadows near camera, fine grains where
+we can see them. Give us a low asymmetric dune lip, a shallow wind scour
+and a distant cold Atlantic with a softer horizon. The present hills look
+like the same mottled material stretched over smooth humps.
+
+The little shed around F2310 reads like a box. Stage the camp at a credible
+distance from the hill. Use the distinctive wide opening of the hangar,
+black interior with a hint of rafters, raised door and supports, weathered
+unequal boards, roof overhangs and diagonal bracing. Place the smaller
+living and workshop building off to one side where geography permits.
+Bed both into drifting sand, with real contact shadows. It is fine to see
+less of the camp. A single convincing silhouette beats a conspicuous prop.
+Give the red pennant a fabric edge and a response to the same light wind
+that shapes the ground. Preserve the stronger wind for the later attempt.
+
+At F2236–2250 the overhead is our one chance to understand the Flyer.
+Give the whole machine about 20–24 consecutive readable frames by spending
+less of the existing sweep in radial blur. Let us read forward elevator,
+two wings, twin rear propellers and rudders against the sand. Keep moving.
+Keep the pilot position hidden. This is already a running machine.
+
+Retain the downhill rail for 14 December and save the improved environment
+for level ground on 17 December. The recurring viewpoint belongs to the
+wing. The two launches happen at different places.
+
+4    LET THE FAILURE LAND    /    the end of E14
+
+At present I can follow the ground rushing up and the left tip scraping.
+The split shoe is small, behind the struts, and easy to miss. Seen cold,
+this risks reading as a landing. The audience needs to know what broke
+so it can recognise what somebody put right.
+
+F2362–2466    Preserve the uninterrupted 105 pictures clear of the ground,
+              existing flight, attached outboard rig and 67.02° horizontal
+              field. Keep F2466 clear. No retime, reframing or insert here.
+F2467–2470    Keep the left tip touching near (1153, 880) on F2467. A brief
+              scuff cuts into the sand and throws a few grains backwards.
+F2471–2532    Hard cut on movement to a low three-quarter detail of the
+              loaded skid. See it take the strain and split on F2472. Use
+              the actual existing break in world space. Give the two sides
+              a readable gap, a pale torn fibre and a short furrow ending
+              under the wood. A stay shivers and dies away. Let a few
+              grains trickle back into the groove. Keep one recognisable
+              fastening or grain mark on the surviving part. Let the last
+              instant go still. The audience should feel the silence.
+F2533–2541    Copy the same nine near-black pictures. End there.
+
+Retain the original return rig for the later flight. Also save a separate
+matched close-up camera for the repaired skid at F2542, including focus,
+surviving landmark, framing and exact screen location of the break. Preserve
+the old records. Record the two new match references by name. Check the
+cut at 1× on a laptop-sized view with no explanation. Can you tell what
+failed? Can you imagine exactly where the repair will appear?
+
+07    CONTINUITY ONLY    /    save this direction, do not render 07 yet
+
+Nick’s propeller start belongs on 17 December. It fits both music edits.
+F2542–2618    Same close view, now repaired. Match the fastening. Fresh
+              timber and the new joint catch light. Quiet date. Level rail.
+F2619–2655    Follow the chain from the sprocket to a wooden propeller
+              root. The blades come under load. Echo the first silk pull.
+F2656–2693    A firm pull turns both props together in opposite directions.
+              The chain draws tight. An instant almost still on compression.
+              Keep the human effort beyond the frame.
+F2694         The engine catches on the musical impact, film time 89.800 s.
+F2694–2845    A second uneven impulse settles into sustained rotation.
+              Catch the other prop through the struts. One crossed drive,
+              one common motion, vibration in the stay, restraint under
+              load. Keep both props, chains and engine mechanically linked.
+              No starter motor, isolated prop spin, reverse strobe or
+              repeated comic misfires. The hesitation is dramatic timing.
+              The Flyer itself has yet to move. Keep both music cuts viable.
+
+REFERENCE NOTES FOR THE WORK   /   public historical references only
+Wright photographs of the launch slope and tracks, 14 December 1903
+https://www.loc.gov/resource/ppprs.00613/
+https://www.loc.gov/item/2001696578/
+Camp buildings, November 1903
+https://www.loc.gov/item/2001696490/
+https://home.nps.gov/places/000/1903-hangar.htm
+Starting the propellers together and the holdback
+https://www.nps.gov/places/7-getting-off-the-ground.htm
+https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm
+Use as design evidence only. Keep original art and dimensional ASHEN
+construction. No photographic backdrops. No separate research assignment.
+
+PRODUCTION AND DELIVERY
+
+• Reuse the successful 04–06 layouts and 05’s composed local transforms.
+  Build terrain and architectural parts once. Instance varied tree sections,
+  keep only moving tips, water and wind details dynamic. Keep contributors
+  to shadows and reflections beyond frame. Avoid a per-sample scene rebuild.
+  Spend the time saved on design. The Catch is our floor. More detail the
+  closer we get, including the ground.
+
+• Compare a few cheap matched views to the actual previous cut at F744,
+  F1068, F1211, F2310 and the new fracture. If the landscape still reads
+  as repeated geometry, improve the art before committing hundreds of frames.
+  Test short consecutive native windows for the knot, water, overhead,
+  contact and break. Keep 48 samples as reference. Only adopt a supported
+  cheaper setting after an identical-frame test genuinely saves time with
+  no visible loss at speed or in crops. Keep 48 if uncertain. Bring any
+  visible trade to Nick with the comparison and minutes saved before use.
+
+• Forecast each changed shot from real movement. Separate startup,
+  validation, admission, worker and wall time. Count overlaps once. Above
+  2 s per moving picture for validation plus worker after startup, spend
+  at most 15 extra minutes on one targeted project improvement and repeat
+  the same test. Isolate expensive outliers. Progress independent work.
+  No lengthy investigations, full draft variants or extra proof reels.
+
+• Preserve validation, managed recovery, GPU sharing, resource safeguards
+  and Nick’s priority. Resume the last verified unit promptly when permitted.
+  No extra quiet thresholds. No engine, system or sealed-source changes,
+  Git, posting, uploads, purchases or cleanup. Keep the work private.
+
+• Verify the 2,542-frame joined film, normal playback, protected prefix,
+  changed joins and exact event frames. Copy unaffected pictures wherever
+  compatible. Keep editable assets and verified checkpoints locally.
+  Return the joined film and ZIP paths first. One compact review ZIP with
+  01_Opening.mp4 and 02_Review.txt. Include changed ranges, reopen paths,
+  both return references, weakest moment, actual costs, time saved and
+  limitations. Stop at F2541 for director review.
+
+
+────────────────────────────────────────────
+7 / 7     07–10     Through the Last Note
+────────────────────────────────────────────
+
+A LITTLE FURTHER     /     07–10     /     THROUGH THE LAST NOTE
+Nick’s overnight direction for Windows Codex     •     Private ASHEN 04 Edition 06
+
+R01 is our approved working cut. The paper, valley, dunes, camp and broken
+skid stay. Nick has one reservation about the stork. Its pass comes last.
+
+Tonight make the rest of the film in ASHEN. This supersedes the old stop
+at F2541. Aim for one polished, playable film from the first line of ink
+to the end of the music by morning. Work through 07, 08, 09 and 10 in
+order. Finish, check and save a playable joined cut after each chapter.
+Give Nick the path and carry straight on. No routine approval stops.
+If interrupted, reopen the most recent verified work and continue.
+
+The audience already knows what happens when the left wing gets that
+close to the sand. Make them brace for it. The most important thing you
+will direct tonight is the impact that never comes.
+
+THE CUT
+
+Read the installed starter and the actual R01 handover first.
+[ASHEN]\START_HERE.md
+[FILM]\R01\OPEN.md
+In R01 read Studio\Continuity07.txt and Evidence\ShoeReturn.json,
+WingPerch.json, PortTip.json and LaunchGround.json. Reopen and verify
+through the documented installed Start.ps1 / managed project route.
+Use fresh, recoverable edits. Never write over a sealed source or take.
+
+Use R01’s joined 01_Opening.mp4 through F2541. Check the film hash
+677ae58fa3f9d048a6bf2751480e936be95f90f3103250a8b3c5bd72b9fbc7ae
+Preserve all 2,542 decoded pictures, including the nine near-black frames.
+Copy compatible streams. There is one optional, reversible exception below.
+
+Silent 1920 × 1080 at 30 fps. Global frames start at zero, inclusive.
+Plan for full music edit 01. Source seconds = 19.000 + F/30. The director
+adds the score. No audio needed here. Follow these cues exactly.
+
+                        New frames      Joined count     End exclusive
+07  F2542–3300              759             3,301           110.033 s
+08  F3301–3963              663             3,964           132.133 s
+09  F3964–4512              549             4,513           150.433 s
+10  F4513–5123              611             5,124           170.800 s
+
+The Catch is the floor. Use the best of R01 as the minimum here. Keep the
+original reference and material artwork process on dimensional geometry.
+The closer we get, the more we discover. No people, hands, human shadows,
+reflections or narration. Compose around occupied positions. Never show
+an empty pilot station flying itself. No explanatory graphics. Retain
+editable, restrained captions and clean pictures for the final mix.
+
+07     THE RETURN     /     17 DECEMBER 1903
+
+F2542–2618   On the downbeat, open on the very same brass slot and grain
+eye. The gap has gone. Leave the old wood on our side of the repair. The
+light picks out a new cut, tight joint and fresh timber towards the nose.
+Give the eye time to recognise the mend. Set “17 December 1903” in the
+same hand as the first date. Establish level ground on the 17th. The
+downhill attempt on the 14th is over.
+
+Use the recorded pupil and lens. At 1080p from top left, slot centre
+(1639.34, 610.52), joint (1317.50, 562.31), focus 1.856321 m. Look at
+F2515–2532 and the proposed pickup either side of the black at speed.
+The repair is our dramatisation. Keep it modest.
+
+F2619–2655   Ride a chain link from sprocket to the propeller root. Oil
+in the roller, timber built in laminations, one worn edge catching light.
+Recall the tension in the very first silk thread.
+
+F2656–2693   Nick’s idea. Two people beyond the frame give the two rear
+propellers one firm simultaneous pull. Opposite rotation, one common
+engine, one crossed chain. The drive takes up. A blade almost stops on
+compression. For a fraction of a second we wonder whether it will go.
+
+F2694        It catches. Exactly 89.800 seconds into the film.
+
+F2694–2845   One uneven impulse, then sustained power. Find the other
+propeller through the struts as the stay begins to hum. Keep rotation,
+chains and engine phase mechanically linked through the shutter. Read
+both directions before the blur builds. No repeated misfires, reversing
+strobe or starter motor. Show a taut restraint and a stationary Flyer
+before leaving this beat. The hesitation is our staging.
+
+F2846–2997   Get down at sand level. A tiny clump by the skid crumbles.
+The loose grains run backwards through the propwash. The brass screw
+has scarcely shifted against a nick in the rail. All that power, held.
+
+F2998–3148   Pick up the vibrating wire and follow it into the fastening.
+Let a travelling reflection reveal its tension. Move closer until the
+audience is willing it to let go. Vary the rhythm. No countdown.
+
+F3149–3300   Release. The line falls slack and the dolly starts rolling.
+Give the first few inches weight. Then the supports pass faster. Keep
+the rail on level ground. Let the bicycle hubs and guide earn a glimpse.
+
+Build F2846–3148 as one removable 303-frame passage. Render it for the
+full cut. F2845 must also cut cleanly straight to F3149, with the same
+power, wind and light. Keep clean edit points for the shorter score 01B.
+Make one movie. If this passage alone would cost us the ending, use
+01B for the joined review, cutting F2845 direct to F3149. Keep the
+same source frame IDs for all work. In that case only, subtract 303
+from the joined positions from F3149 on. The four checkpoint counts
+become 2,998 / 3,661 / 4,210 / 4,821. Label the choice clearly in the
+review. Never change the two flight durations.
+
+08     A LITTLE FURTHER     /     TWELVE REAL SECONDS
+
+F3301–3394   Slip back into the saved outboard camera, 67.02° horizontal.
+Look at F2362–2467 before building this. Bring back the same piece of
+rigging, the same edge of cloth, the same corner in which the sand hurt
+us. The skids lift off the dolly at F3395. Leave the dolly on the rail.
+
+F3395–3754   One shot. Exactly 360 consecutive airborne pictures. The
+mounted lens stays with the machine. No cut, retime, interpolation,
+dissolve, cutaway or text during the twelve seconds. Target about 120 ft
+(36.6 m) over the ground, low in a strong headwind. Pitch corrections,
+modest ground speed, a living fabric bay. Keep the horizon believable.
+
+  F3395–3499   First 105 frames clear. The nose hunts. The left edge
+               dips. Recall the framing of the failure on a new path.
+  F3500        Our old contact frame. Keep rolling. The dark edge of
+               the tip comes close to the sand and a thin strip of
+               sunlit ground survives between it and its shadow.
+  F3500–3603   Let the strip widen. We realise we are still flying.
+  F3604–3698   Shadow crosses uneven sand. One measured correction and
+               the ground comes back. Let the wind supply the speed.
+  F3699–3754   Density in the passing sand rises. Skids approach.
+               Keep the entire aircraft clear through F3754.
+
+F3755–3868   First touchdown on the last massed hit. The skids take the
+load. A short run, fabric and wire still moving after everything stops.
+Carry our eye onto the hem of the lower left wing.
+
+F3869–3963   As the piano returns, hold the moving hem under the words
+
+                         12 seconds.    120 feet.
+
+Check clearance and continuity on the actual motion. At laptop size,
+does the viewer hold their breath at F3500 without being told to?
+
+09     THE THREAD     /     KEEP THE DESTINATION SECRET
+
+F3964–4057   Move into that lower left wing. Unbleached cotton muslin.
+Fine twisted yarn, a plain over-and-under weave, pressure where one
+thread crosses another, stray fibres backlit along a single opening.
+Let one filament cross black like the silk at the beginning. The cloth
+remains on the Flyer. Nothing tears off or flies into space.
+
+F4058–4207   On the low note, a fine curve of blue daylight appears
+through the space between the strands. At first it could be the edge
+of a fibre. Change focus. It is Earth. Give us the shock of the scale.
+A slim atmosphere, a weather system breaking up below it, night falling
+round the sphere. Let Earth get small enough to fit through the weave.
+
+F4208–4340   Leave the blue behind. As the lens travels, a few points
+of light hold position a moment too long. One slides across a crease.
+We are looking at glints in folded amber film. Use a deliberate optical
+match to cross the years. No rocket, tunnel, literal trip or stock plate.
+
+F4341–4435   Find the weave again through its protective film, then
+move just far enough to see how carefully somebody fastened it. This
+tiny object is the reason for the entire film. Give it the opening’s
+level of craftsmanship. No destination, name or wide view yet.
+
+Model one physical assembly for 09 and 10. NASA/JPL PIA24438 shows the
+original 13 mm square. PIA24291 shows the installation. Cloth enclosed
+and secured to a cable beneath the dark, chequered solar panel. A fold
+of orange-brown tape hugging the bend, a sliver of golden cloth visible,
+a blue return wire, fine white lacing. Three wraps cross at a minute grey
+dot of epoxy. Put the dot in. Keep the packet small, tight and secure.
+Let the lens come close. No exposed flag of cloth or invented writing.
+
+F4436–4512   Two piano notes. A blade glint one way, another the other.
+Two coaxial rotors begin to turn. Look from under the panel, guarding
+the sky colour. Think back to Leonardo’s screw that turned on the desk
+and stayed there. Cut outside at the swell, eliding the rest of spin-up.
+
+10     ANOTHER SKY     /     ONE MORE MILLIMETRE
+
+F4513–4645   A fine black landing leg resting on ochre grit. The rotors
+are at speed. A beat of weight. Then daylight under the foot. Look at
+F096–118 first. At F102 the wooden point lifts near 81% across and 61%
+down. Use that composition and light gap for the nearest foot here.
+Do it with the actual shot. No flashback. Only now let the lens rise
+enough to discover four legs, the little gold body and a Martian horizon.
+
+Design to Ingenuity’s proportions. Height about 49 cm, two stacked
+1.2 m diameter rotors with two carbon blades each, four splayed composite
+legs, solar panel above. Model the creased insulation, fixings,
+harness, mast and blade roots. Test counter-rotation and exposure blur in
+motion at 30p. At full speed avoid frozen blades and solid painted discs.
+
+Give Jezero a distinct geology. In focus, one angular stone embedded in
+fines, small wind tails, a scatter changing in size and density. Beyond,
+low broken rims lost in dusty distance and a pale, warm sky. One sun,
+coherent contact shadows, restrained dust if any. Keep the aircraft tiny
+against the place. Avoid red-filtered Kitty Hawk and generic crater rows.
+
+F4646–4777   A first-flight excerpt. Rise towards a hover roughly three
+metres up. Hold over the same patch of ground with a small correction.
+Let the camera give us scale. Keep the little shadow in sight.
+
+                         Wright Brothers Field
+                         Mars · 19 April 2021
+
+F4778–4966   Return briefly beneath the panel. Find that amber fold and
+white knot instantly. Then cut wide enough to feel how small this thing
+is. Let the following words stay comfortably readable across the cut.
+
+                  Ingenuity carried a piece of cloth
+                  from the Wright Flyer’s lower left wing.
+
+F4967–5123   Land the title on the low closing note. Leave it room to
+resonate. A quiet fade through the tail. No further reveal or end logo.
+
+                            A Little Further
+
+Aim for a calm, beautifully spaced title and unobtrusive, high-contrast
+captions with a consistent safe area. Move compositions to make room for
+them. Check every word at laptop and phone size. Preserve clean versions.
+All frames to F5123 count, including the musical decay.
+
+HISTORICAL DESIGN REFERENCES    /    facts and design evidence only
+
+The directions above are enough to proceed offline. If references are
+available use them for proportions and materials. Build original ASHEN
+shots. No research detour, external uploads or photographic backdrops.
+
+NPS, linked start, holdback, rail and dolly
+https://www.nps.gov/places/7-getting-off-the-ground.htm
+https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm
+NASA/JPL, swatch before and after mounting
+https://www.jpl.nasa.gov/images/pia24438-pride-of-the-west-mdash-and-mars/
+https://science.nasa.gov/photojournal/swatch-of-wright-brothers-flyer-1-attached-to-mars-helicopter/
+NASA/JPL, proportions and first flight
+https://www.jpl.nasa.gov/news/press_kits/mars_2020/ingenuity/landing/quick_facts/
+https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/
+
+OPTIONAL     /     PINIONS     /     AFTER A VERIFIED ENDING IS SAFE
+
+If time permits, finish one focused improvement in a separate revision
+of R01 Pinions E17b. Confine any replacement to the necessary pictures
+inside F1287–1405. Keep the safe full cut. Use spare CPU time during
+managed waits for preparation if it won’t delay 07–10.
+
+Watch the bank from 44.3 s. Compare F1376, F1385 and the run to F1406.
+The white coverts catch light in tidy scalloped rows. There is a join
+behind the head. The dark flight feathers move as one rigid fan.
+
+• Blend the crown, nape and neck through a continuous taper and short
+  directional feathers. Remove the collar in both silhouette and light.
+  Let scapulars overlap the shoulder and break up the straight seam.
+• Vary covert breadth, overlap, lifted edges and softness by tract.
+  Let the white retain warm lit surfaces, cool occlusion and delicate
+  edge transmission. Break the even shine. Black feathers need tapered
+  shafts, asymmetric vane detail and a restrained grazing sheen. Avoid
+  tiled barbs, bright outlines and general noise.
+• Let one change in load travel out from the wrist. A few outer tips
+  flex, separate by slightly different amounts, lag and settle. Keep
+  the glide, shadow timing, lens and body path. No flap or random flutter.
+  Preserve the original final fan and shaft registration into F1406 ink.
+  It already matches to within a pixel. Protect that cut above all.
+
+Compare short moving windows at 1× against R01. Accept the revision only
+if the bird reads as alive, feathers stay stable and the ink cut is as
+good. Otherwise retain R01. No repeat cycle. Report which cut is in use.
+
+KEEP PRODUCTION MOVING
+
+1. Use 05’s composed local transforms and R01’s sets. Build the fixed
+   drive, rail, camp and terrain once. Move the aircraft as an assembly,
+   instance links along a path, animate only true relative movement.
+   Keep the wing camera attached. Concentrate detailed sand along the
+   close path. Limit actual woven fibres to the macro area, blend to the
+   same artwork at distance. Reuse one helicopter, cable and ground set.
+   Preserve off-screen shadow, reflection and occlusion contributors.
+
+2. Block a few cheap views, then use short consecutive native moving
+   samples from each distinct shot to test appearance and predict cost.
+   Focus on engine catch, close clearance, weave, rotor blur and foot
+   separation. Check at 1× and in crops. 48 samples is the reference.
+   Adopt a supported cheaper setting only after matching identical moving
+   frames with a real saving and no visible loss. If in doubt stay at 48.
+   Bring a visible trade to Nick with the comparison and minutes saved
+   before adopting it. Continue at reference quality meanwhile.
+
+3. Estimate chapter and overall finish from actual movement, including
+   build, validation, fixed startup, worker, admission and review. Count
+   overlapping clocks once. Report first estimate, material slips and
+   checkpoints. Above 2 s per moving frame for validation plus worker
+   after startup, spend at most 15 extra minutes on one targeted project
+   change, then retest identical frames. Isolate an expensive outlier,
+   work on independent shots and give the measured alternative. Avoid
+   redundant studies. A finished ending takes priority over bird work.
+
+4. Keep the installed managed route, validation, recovery, resource and
+   space checks, GPU sharing and Nick’s priority. Use supported resume
+   promptly when eligible. No extra quiet rules, busy polling, safeguards
+   bypass, engine or system changes, swaps, Git, publishing, purchases,
+   uploads or cleanup. Keep work local and private. On genuine holds,
+   use available time for independent design, assets or assembly.
+
+5. Verify every checkpoint for count, order, protected decoded pictures,
+   joins, normal-speed playback and reopen path. Confirm F3394/3395,
+   F3499/3500, F3754/3755 and the full airborne interval. Preserve good
+   shots and recover locally. Leave a playable cut if work is interrupted.
+   No placeholder pictures or blank inserts. Record the next exact action.
+
+DELIVER ONE PRIVATE DIRECTOR REVIEW
+
+Joined film and ZIP paths first. Verify a compact ZIP containing only
+01_Opening.mp4 (latest continuous silent cut) and 02_Review.txt. Preserve
+editable sources, clean plates and working checkpoints locally. No full
+alternate films or proof reels. In the note give frame count, music edit,
+caption times, stork decision, strongest and weakest moments, what was
+staged by hand, limitations and exact reopen paths. Include actual UTC
+start, first main render, finish, delivery, samples, worker, validation,
+admission, retries and net waits. State what saved time on which frames.
+If incomplete, list finished shots beyond the join and the resume point.
+
+If nothing else is said in the morning, I want Nick to see a sliver of
+light under that foot and remember the point of wood on the paper.
+
+APPENDIX
+
+A LITTLE FURTHER    /    Additional direction from Nick Kieswetter
+
+Verbatim excerpts from the production conversation, outside the seven briefs.
+
+Opening commission
+
+The enclosed footage from The Catch establishes
+a standard you must EXCEED. Matching that quality
+is grounds for rejection.
+
+Take ownership of the artistic and technical work.
+Use your judgement, inspect your renders critically,
+refine relentlessly and complete the assignment
+without waiting for routine approvals.
+
+Our golden rule applies throughout.
+
+The closer you get, the more detail you discover.
+
+After the completed silent cut
+
+Please can you give me a scored version to watch?

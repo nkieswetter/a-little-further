@@ -1,0 +1,46 @@
+{
+  "10": {
+    "first": 4513,
+    "stop": 5124,
+    "sequence": [
+      "Toe",
+      "Crane",
+      "@MarsField",
+      "@SmallPiece",
+      "@ClosingTitle"
+    ]
+  },
+  "07": {
+    "first": 2542,
+    "stop": 3301,
+    "sequence": [
+      "@Return17",
+      "Bearing",
+      "Opposition",
+      "Across",
+      "Taut",
+      "Spindrift",
+      "Holdback",
+      "Roll"
+    ]
+  },
+  "08": {
+    "first": 3301,
+    "stop": 3964,
+    "sequence": [
+      "Further",
+      "@Letter12"
+    ]
+  },
+  "09": {
+    "first": 3964,
+    "stop": 4513,
+    "sequence": [
+      "Pride",
+      "Day",
+      "Pins",
+      "Bond",
+      "Bells"
+    ]
+  }
+}

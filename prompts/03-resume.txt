@@ -1,0 +1,28 @@
+A LITTLE FURTHER   /   TASK 03   /   THE TURN
+Competition production direction from Nick
+
+Resume Task 03 now from your last safe point. The E17 read-only audit is complete. This replaces the proposed performance investigation. Keep the original Task 03 creative brief, delivery, safeguards and authority. Preserve work already done. If a main pass is underway or sealed, retain it. No new E17 runs, engine investigation or separate report.
+
+MAKE THE CAMERA FLY. KEEP THE FOOT PLANTED.
+
+E17 spent 1h 36m 50s building scenes inside the worker. The opportunity in this shot is that the screw can turn without changing its shape. Use the following approach within the documented private Edition 06 project interface.
+
+• Carry E17’s actual paper, ink, light, lens and surface detail across F476/477. Keep the set, drawing and fixed foot static wherever physically appropriate. Avoid dragging the whole animated wing and page rig through every exposure. Retain anything that still affects shadows, reflections, transmission or the join.
+
+• Design the helix, ribs, stitching and drum in local coordinates. Wherever supported, prepare their fixed geometry once and animate the assembly by its pose about a true axis. Preserve grain, lacing, the little pucker and real moving shadows. Limit deformation to what actually changes shape, such as the emerging edge and paying-out cord. Camera movement alone should not require remaking the model.
+
+• If separate transforms are unavailable, reuse immutable project geometry and apply the supported transforms to the moving groups in bulk where possible. Keep each sample independent. No stale arrays, frozen movement, substituted plates or skipped checks. Use only supported project techniques. Leave the engine and installed settings untouched.
+
+CATCH A SLOW SHOT EARLY
+
+Use the original brief’s planned tests. Check the join, first separation, loaded cord, grounded silhouette and final wooden arc cheaply. Use the shortest useful consecutive run through the fastest rotation at final quality. Check apparent reversal, seam flicker and stable contact at speed. No extra preview film.
+
+From those existing receipts, separate validation, worker and admission. Look at scene build and diagnostics where recorded. Separate fixed launch cost from moving-frame cost. Ignore the clipped GPU counter. Estimate the main pass using the actual motion, with uncertainty for untested parts. Opus managed roughly 0.14 seconds per rendered picture including encoding across different shots. Treat that as an ambition, never a promised time.
+
+If the moving frames still take seconds apiece, make one focused project-level improvement to the largest measured cost. Spend at most 15 extra minutes on performance work. Recheck the affected motion with identical settings. Keep the faster version only if it preserves the image and movement. If the cost remains high, give Nick the measured rate, likely finish and limiting stage. Continue autonomously on the fastest verified route that meets the picture brief. No further audit loop.
+
+FINISH THE FILM
+
+Keep F477–647 inclusive, 171 new frames at 1080p30, all 48 final shutter/aperture positions, full validation, verification, recovery, GPU sharing and Nick’s priority. Honour the original timing and update instructions. No extra holds, engine swaps, changes to protected work, external actions or cleanup.
+
+Reuse the first 477 sealed frames. Check the join and final arc at normal speed. Preserve the match into the next shot. Return the silent 21.600-second opening and original compact review ZIP as specified. Add the measured moving-frame cost and any remaining limitation to the existing note. No additional deliverables.

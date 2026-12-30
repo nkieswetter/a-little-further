@@ -1,0 +1,1506 @@
+{
+  "interface": "studio/1",
+  "effects": {
+    "RULE": 1,
+    "VEIL": 1
+  },
+  "bindings": {
+    "die": 7,
+    "depth": 5,
+    "src": 0,
+    "ambient": 1,
+    "veil": 2
+  },
+  "weights": [
+    0.16,
+    0.34,
+    0.34,
+    0.16
+  ],
+  "atlas": [
+    4096,
+    1024,
+    4
+  ],
+  "plans": {
+    "main": {
+      "frames": 133,
+      "options": {
+        "samples": 48
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          132,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        16,
+        39,
+        60,
+        83,
+        93,
+        104,
+        125,
+        131,
+        132
+      ],
+      "clean": "Pins.mp4",
+      "board": "Pins_Test.mp4"
+    },
+    "rough": {
+      "frames": 12,
+      "options": {
+        "samples": 4,
+        "study": [
+          4208,
+          4235,
+          4262,
+          4302,
+          4332,
+          4341,
+          4369,
+          4399,
+          4435,
+          4443,
+          4476,
+          4508
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          1
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "Layout.mp4",
+      "board": "Layout_Test.mp4"
+    },
+    "hinge": {
+      "frames": 12,
+      "options": {
+        "samples": 4,
+        "study": [
+          4214,
+          4238,
+          4261,
+          4291,
+          4304,
+          4327,
+          4343,
+          4364,
+          4388,
+          4412,
+          4421,
+          4434
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          1
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "hinge.mp4",
+      "board": "hinge_Test.mp4"
+    },
+    "dual": {
+      "frames": 12,
+      "options": {
+        "samples": 4,
+        "study": [
+          4436,
+          4451,
+          4462,
+          4471,
+          4486,
+          4499,
+          4506,
+          4512,
+          4778,
+          4801,
+          4821,
+          4849
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        8.46
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          1
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "dual.mp4",
+      "board": "dual_Test.mp4"
+    },
+    "points": {
+      "frames": 10,
+      "options": {
+        "samples": 48,
+        "study": [
+          4208,
+          4209,
+          4210,
+          4211,
+          4212,
+          4213,
+          4214,
+          4215,
+          4216,
+          4217
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          9,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "clean": "points.mp4",
+      "board": "points_Test.mp4"
+    },
+    "midfold": {
+      "frames": 9,
+      "options": {
+        "samples": 48,
+        "study": [
+          4264,
+          4265,
+          4266,
+          4267,
+          4268,
+          4269,
+          4270,
+          4271,
+          4272
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          8,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "clean": "midfold.mp4",
+      "board": "midfold_Test.mp4"
+    },
+    "textile": {
+      "frames": 10,
+      "options": {
+        "samples": 48,
+        "study": [
+          4341,
+          4342,
+          4343,
+          4344,
+          4345,
+          4346,
+          4347,
+          4348,
+          4349,
+          4350
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          9,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "clean": "textile.mp4",
+      "board": "textile_Test.mp4"
+    },
+    "lace": {
+      "frames": 10,
+      "options": {
+        "samples": 48,
+        "study": [
+          4404,
+          4405,
+          4406,
+          4407,
+          4408,
+          4409,
+          4410,
+          4411,
+          4412,
+          4413
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          9,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "clean": "lace.mp4",
+      "board": "lace_Test.mp4"
+    },
+    "ring": {
+      "frames": 12,
+      "options": {
+        "samples": 48,
+        "study": [
+          4474,
+          4475,
+          4476,
+          4477,
+          4478,
+          4479,
+          4480,
+          4481,
+          4482,
+          4483,
+          4484,
+          4485
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        8.46
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "ring.mp4",
+      "board": "ring_Test.mp4"
+    },
+    "back": {
+      "frames": 10,
+      "options": {
+        "samples": 48,
+        "study": [
+          4800,
+          4801,
+          4802,
+          4803,
+          4804,
+          4805,
+          4806,
+          4807,
+          4808,
+          4809
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          9,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "clean": "back.mp4",
+      "board": "back_Test.mp4"
+    },
+    "reverse": {
+      "frames": 5,
+      "options": {
+        "samples": 48,
+        "study": [
+          4443,
+          4461,
+          4479,
+          4497,
+          4511
+        ],
+        "same": true
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        8.46
+      ],
+      "dense": [
+        [
+          0,
+          4,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clean": "reverse.mp4",
+      "board": "reverse_Test.mp4"
+    },
+    "halt": {
+      "frames": 5,
+      "options": {
+        "samples": 48,
+        "study": [
+          4443,
+          4461,
+          4479,
+          4497,
+          4511
+        ],
+        "stopped": true
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        8.46
+      ],
+      "dense": [
+        [
+          0,
+          4,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clean": "halt.mp4",
+      "board": "halt_Test.mp4"
+    },
+    "resin": {
+      "frames": 5,
+      "options": {
+        "samples": 48,
+        "study": [
+          4341,
+          4359,
+          4374,
+          4411,
+          4435
+        ],
+        "bare": true
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          4,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clean": "resin.mp4",
+      "board": "resin_Test.mp4"
+    },
+    "dry": {
+      "frames": 5,
+      "options": {
+        "samples": 48,
+        "study": [
+          4341,
+          4359,
+          4374,
+          4411,
+          4435
+        ],
+        "dry": true
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          4,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "clean": "dry.mp4",
+      "board": "dry_Test.mp4"
+    },
+    "iron": {
+      "frames": 7,
+      "options": {
+        "samples": 48,
+        "study": [
+          4247,
+          4268,
+          4301,
+          4333,
+          4341,
+          4398,
+          4411
+        ],
+        "flat": true
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          6,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "clean": "iron.mp4",
+      "board": "iron_Test.mp4"
+    },
+    "remove": {
+      "frames": 7,
+      "options": {
+        "samples": 48,
+        "study": [
+          4247,
+          4268,
+          4301,
+          4341,
+          4359,
+          4374,
+          4411
+        ],
+        "loss": 1
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          6,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "clean": "remove.mp4",
+      "board": "remove_Test.mp4"
+    },
+    "move": {
+      "frames": 7,
+      "options": {
+        "samples": 48,
+        "study": [
+          4247,
+          4268,
+          4301,
+          4341,
+          4359,
+          4374,
+          4411
+        ],
+        "loss": 2
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.144"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          6,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "clean": "move.mp4",
+      "board": "move_Test.mp4"
+    },
+    "bond": {
+      "frames": 95,
+      "options": {
+        "samples": 48,
+        "start": 4341
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          94,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        18,
+        33,
+        37,
+        57,
+        70,
+        85,
+        93,
+        94
+      ],
+      "clean": "Bond.mp4",
+      "board": "BondControl.mp4"
+    },
+    "bells": {
+      "frames": 77,
+      "options": {
+        "samples": 48,
+        "start": 4436
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        8.46
+      ],
+      "dense": [
+        [
+          0,
+          76,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        7,
+        18,
+        25,
+        43,
+        47,
+        61,
+        65,
+        75,
+        76
+      ],
+      "clean": "Bells.mp4",
+      "board": "BellsControl.mp4"
+    },
+    "knot": {
+      "frames": 73,
+      "options": {
+        "samples": 48,
+        "start": 4778
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          72,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        11,
+        26,
+        35,
+        51,
+        71,
+        72
+      ],
+      "clean": "Knot.mp4",
+      "board": "KnotControl.mp4"
+    },
+    "brinkle": {
+      "frames": 12,
+      "options": {
+        "samples": 4,
+        "study": [
+          4208,
+          4217,
+          4225,
+          4233,
+          4243,
+          4252,
+          4262,
+          4271,
+          4279,
+          4287,
+          4298,
+          4311
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          1
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "brinkle.mp4",
+      "board": "brinkle_Test.mp4"
+    },
+    "dress": {
+      "frames": 12,
+      "options": {
+        "samples": 4,
+        "study": [
+          4311,
+          4323,
+          4341,
+          4364,
+          4376,
+          4386,
+          4397,
+          4405,
+          4412,
+          4419,
+          4427,
+          4435
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          1
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "dress.mp4",
+      "board": "dress_Test.mp4"
+    },
+    "coaxial": {
+      "frames": 12,
+      "options": {
+        "samples": 4,
+        "study": [
+          4436,
+          4444,
+          4451,
+          4458,
+          4462,
+          4471,
+          4481,
+          4486,
+          4491,
+          4499,
+          4506,
+          4512
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        8.46
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          1
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "coaxial.mp4",
+      "board": "coaxial_Test.mp4"
+    },
+    "exhibit": {
+      "frames": 12,
+      "options": {
+        "samples": 4,
+        "study": [
+          4778,
+          4783,
+          4791,
+          4799,
+          4804,
+          4811,
+          4817,
+          4824,
+          4831,
+          4839,
+          4847,
+          4850
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          11,
+          1
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "clean": "exhibit.mp4",
+      "board": "exhibit_Test.mp4"
+    },
+    "runner": {
+      "frames": 8,
+      "options": {
+        "samples": 48,
+        "study": [
+          4225,
+          4226,
+          4227,
+          4228,
+          4229,
+          4230,
+          4231,
+          4232
+        ]
+      },
+      "transport": {
+        "depth": 1,
+        "key": "0.831,1.73,3.73",
+        "sky": "0.671,1.41,3.39",
+        "own": "1.126,.711,.357",
+        "second": "1.11,1.37,1.82",
+        "return2": "1.052,.559,.237",
+        "decay": "1.171",
+        "blocked": "opaque"
+      },
+      "material": "honey.glsl",
+      "mapping": {
+        "kind": "decal",
+        "width": "64.0",
+        "height": "16.0",
+        "offset": "0.0"
+      },
+      "shadow": [
+        6,
+        1.594
+      ],
+      "dense": [
+        [
+          0,
+          7,
+          12
+        ]
+      ],
+      "layout": "grid",
+      "gop": true,
+      "keep": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "clean": "runner.mp4",
+      "board": "runner_Test.mp4"
+    }
+  }
+}

@@ -1,0 +1,172 @@
+A LITTLE FURTHER    /    02    THE LAST RIB
+Private direction for Nick’s Windows Codex    ·    ASHEN 04 Edition 06
+
+Protect 01 E13 as our chosen opening. Make the next 10.900 seconds of the
+film and return the joined 15.900-second opening for review. You own the
+build, art, refinement and checks on the laptop. Work through to a finished
+private review in this session. Stop before animating the aerial screw.
+
+THE IMAGE I WANT US TO REMEMBER
+
+A second shadow crosses the drawing. Then another. For one delicious moment
+we see a whole wing moving across the paper before we have seen it in the air.
+
+We pull back past the last walnut joint. A fan of tapered ribs opens into
+the window light. We can suddenly see through the linen. A fine dark line
+trapped between two layers of the hem is the same silk that seemed to be
+ink five seconds ago. The wing takes one stroke. It cannot leave the bench.
+Across the desk, a loose leaf does.
+
+01  /  WHAT TO KEEP
+
+The first miracle is there at about F025. The gold strand, the fine mark
+and the soft shadow are three different things. At F102–117 the wood lifts,
+the drawing stays behind and the shadow opens away from it. Preserve both.
+Keep the main view, the resistance and the full five seconds. Leave F038
+alone. Through roughly F043–060 the silk is easier to follow than its guide.
+In 02 let us see one connection take the load cleanly as we pass it.
+Do not spend this task polishing or re-rendering 01.
+
+02  /  THE CUT AT FIVE SECONDS
+
+Look at E13 F038–060 before designing the pullback. We have already seen
+the squared end, the little support and clear desk around them. A large
+linen wing cannot suddenly have been attached to that exposed end all along.
+
+Use a deliberate match cut. The first shot is the articulated study on its
+stand. The next is the same design installed as the outermost moving finger
+of the complete working model. Reuse the actual E13 tip assembly, including
+its two pins, leather, peculiarities of the binding and lifted pose. Match
+the point about four fifths across the screen, the gap, the light direction
+and the inclination of the wood. Shift the viewing angle enough to make a
+beautiful new shot. Move from the first few frames. The eye stays on the tip.
+
+Now the inboard joint belongs to a real spar. Let us see how. Keep the
+miniature's full span believable on this desk. No disappearing pedestal,
+growing wood, sudden cloth over the naked point or second copy of the rig
+sitting beside it. The change of shot takes us from study to working model.
+Judge the cut on the joined movie. No dissolve or hidden black frame.
+
+TIMING    ·    global frames, 30 fps, ranges include both ends
+
+F000–149    Existing E13 clean. Keep all 150 frames intact.
+F150–324    175 new frames. Film 05.000 to 10.833. Music 24.000 to 29.833.
+F325–476    152 new frames. Film 10.833 to 15.900. Music 29.833 to 34.900.
+F477        Belongs to the next assignment. Do not render it into this cut.
+
+F150–195    Take our eye inwards from that raised point. One more line
+            straightens. See it bear on a guide and rotate the next member.
+            Let a neighbouring rib’s shadow arrive on the paper ahead of
+            the rib itself. Keep the moving connection legible at speed.
+
+F196–265    Ease back and rise in a shallow arc. The shadows open across
+            the pen studies. The wood comes between us and the window.
+            Let one panel of linen take tension from corner to corner.
+            A slack diagonal crease travels out of it. A second layer of
+            hem stays darker. Let the fabric give us scale.
+
+F266–324    Give us the whole, unmistakable silhouette of ONE beautiful,
+            asymmetric, bat-like experimental wing poised on its support.
+            Root, framed leading edge, fanned ribs, changing panel depths,
+            fine trailing edge. Show the old point at the extremity.
+            Hold the composition long enough to understand it. The last
+            little load still travels through the cloth. The nearby leaf
+            is visible, quiet and easily overlooked.
+
+F325–390    One decisive downstroke. The root remains mounted. The spar
+            leads, the cloth cups the air, the trailing edge follows.
+            Let the shadow race out over the bench. Resist the urge to
+            shake the camera. Make the force come from the wing itself.
+
+F391–476    Stay close enough to see the air arrive. A separate, thin
+            loose leaf has a slightly curled edge in the path of the wake.
+            The corner catches first, a diagonal buckle runs through the
+            sheet, then the rest rolls over its far edge. Follow it down
+            to the drawing uncovered beneath it. Keep the wing's support
+            and the page it stands on firmly planted. No page moves before
+            the stroke can reach it. No repeated beat or decorative breeze.
+
+            End close enough to recognise the ink spiral of the aerial
+            screw and see where its rim will start to rise in shot 03.
+            Leave the spiral entirely on paper. Let the last moving shadow
+            retreat from that line. Avoid an extra pause on the drawing.
+
+Adjust the internal beats for grace and causality. Keep F150, F325 and
+F477 as editorial boundaries. The sheet may respond earlier within the
+stroke if the geometry demands it. F325 begins the beat. Keep the force
+and the first response together in at least one composition. One motivated
+cut into the page turn is available once the connection is unmistakable.
+
+FINISH
+
+Review the existing 01 art and source notes and the supplied The Catch
+extract if available locally. The old wing had luminous fabric and a superb
+silhouette. To exceed it I want to see where force goes in the fabric.
+The closer we get, the more detail we discover.
+
+Let a small hand-cut facet break the even polished edge of a new rib.
+Show where the binding has bitten into wood, the change from end grain
+to long grain, a stitch that draws the hem in, doubled cloth dark against
+light, and one short stray fibre caught in the stitching. Give the linen
+a fine, stable weave at this scale. Avoid a uniform orange glow and any
+shimmer in motion. New ribs belong to the same maker as E13, with small
+differences in taper and joinery. Keep the background subordinate.
+
+The wing and airborne leaf are our own imagined workshop experiment.
+Keep the wing study informed by Codex on the Flight of Birds, f. 11v.
+The aerial screw belongs on a different sheet, informed by Manuscript B,
+f. 83v. See Notes/Sources.md. Use an original drawn study. No invented
+handwriting or claim that this apparatus survives or worked historically.
+
+No people, hands, captions, voice, score in the render, extra inventions,
+shop tour, magic particles or cutaway to the sky. Build proper dimensional
+geometry, mapped materials, changing occlusion and cast shadows in ASHEN.
+No projected beauty plates, AI video, picture warps or outside renderer.
+Use the authorised local material. The film will be scored separately.
+
+WORKING ROUTE
+
+Read the installed starter first and confirm 04_Private_v006.
+[ASHEN]\START_HERE.md
+
+Use PowerShell 7 and the documented checks. Read OPEN.md and the existing
+Edits\E13\FIRST_USE.md. Reopen and verify the protected take.
+
+Set-Location -LiteralPath '[FILM]\01'
+& .\Studio\manage.ps1 verify E13
+
+Use the starter’s documented separate project or new revision workflow.
+Preserve E13, prior evidence, all originals and other work. Use separate
+outputs outside the installation and Downloads. Keep all new artwork,
+geometry, rigging, cameras, animation and light editable. Check free space,
+keep GPU sharing on with Nick first, and use the managed route including
+its chapter option where appropriate. No engine changes, Git activity,
+external transfers, publication, spending or clean-up. If identity or
+verification fails, report the exact blocker. Keep good work separate
+if an effect exposes a genuine engine limit. Do not substitute a runtime.
+
+Prove the join, silhouette, transmitted light and first page curl cheaply
+before committing to the full render. Check that the page does not pass
+through the wood. Link its response to the stroke. Hand-direction is fine.
+For a short comparison, run the same camera and clock with the stroke
+disengaged. The loose leaf must stay down. State what is animated by hand
+and how the response is driven. No claim of simulated aerodynamics.
+
+Play the joined cut silently at 1x at laptop size. Can you track the point
+into the wing? Does the shadow give you a fraction of a second's head start?
+Did the wing turn that page? If any answer is unclear, refine within 02.
+Check moving close detail at full resolution too. Preserve earlier takes.
+
+RETURN ONE COMPACT PRIVATE DIRECTOR ZIP
+
+01_Opening.mp4     Clean E13 + 02, 1920 × 1080, 30 fps, 477 frames, silent.
+02_The_Last_Rib.mp4   Just the new 327 frames, ready for editing.
+03_Proof            Brief alternate view and short matched stroke comparison.
+04_Review.txt       Edition, revision, paths, reopen and verify commands,
+                    actual beat frames, weakest moment, manual work,
+                    limitations and render time versus prep and checks.
+
+Keep the clean films free of overlays. Verify playback, count and duration,
+with no lost or doubled frame at the join. Keep project sources and private
+dependencies on Nick’s machine. Give Nick the pack path and joined movie
+path first. End the task here for director review.

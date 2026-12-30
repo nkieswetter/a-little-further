@@ -1,0 +1,129 @@
+A LITTLE FURTHER    /    03    THE TURN
+Private direction for Nick’s Windows Codex    ·    ASHEN 04 Edition 06
+
+Protect 01 E13 and 02 E17. Make the next 5.700 seconds only.
+F477–647 inclusive, 171 new frames, 1920 × 1080 at 30 fps.
+The joined opening ends at F648 exclusive, 00:21:18 at 30 fps, 21.600 s.
+Music source 34.900 to 40.600 s. Render silent. Nick’s film chat scores it.
+
+The film now has two lovely discoveries. A drawn line can lift something.
+A wing trapped on a bench can turn a page. This time we are going to
+feel absolutely certain that the machine will take off.
+
+The camera is the only thing that leaves the ground.
+
+THE SHOT
+
+Begin with the actual final paper, ink, light and lens of E17. Inspect
+F452–476. The new drawing has a long lower lip pointing right, a hatched
+helix, a central shaft and a spoked base. Preserve the smaller studies.
+Carry any residual camera movement across the join. No establishing pause.
+
+F477–509    A line learns to cast a shadow again. Start at the lower right
+            lip of the ink spiral. The line catches a tiny stitch of light.
+            The curved edge rises just enough to discover that the dark
+            hatching has become the shadows of fine ribs behind linen.
+            Keep the actual ink beneath. Match the drawing from this camera.
+            Give the construction depth as the camera leaves that viewpoint.
+
+F510–555    Follow the outer seam as it winds up around the centre. Reveal
+            a finished miniature, with tapered wood, laced linen stretched
+            over delicate ribs and a genuinely supported shaft. Let the
+            changing perspective explain how a spiral can occupy that
+            flat drawing. No shower of pieces. If the drawing needs a
+            transition, use the real moving cloth edge to hide a clean cut.
+
+F556–605    Give us a clear, nearly complete silhouette against the dark
+            workshop. A taut cord pays off its little drum and the screw
+            gathers speed. The seam goes by once close enough to read.
+            Hold one stationary foot against its mark on the sheet while
+            the rotor moves. Let its shadow travel across the drawing.
+            The grounded base must be unmistakable. Avoid a hover or bounce.
+
+F606–647    Skim the turning linen rim and dive with its shadow to the
+            circular wooden lip of the rotating hub above the fixed foot.
+            The curve fills the image. End with an unmistakable moving
+            arc, a glancing highlight and a legible direction of travel.
+            We cut on the next musical impact to the edge of an engraved
+            silver disc. Save the last framing, radius, centre, screen
+            direction and speed for that match. No silver in this task.
+
+Internal timings can move. The endpoints are fixed. Keep the axis true,
+the connection of ribs to cloth credible and the spinning profile readable
+at 30 fps. Check for apparent reversal or flicker. One seam pulled into a
+small pucker by one stitch is worth a hundred decorative scratches. At
+normal size the screw must read instantly. Closer in, reward curiosity.
+
+This is our imagined model inspired by the separate Manuscript B, f. 83v
+study. The tabletop drive is our invention. Use E17’s drawing and project
+materials. Keep the later model historically distinct in production notes.
+No people, hands, lettering, narration, effects particles or added music.
+Use original dimensional ASHEN geometry, real parallax and attached detail.
+No projected beauty plates, AI video or outside renderer.
+
+WORK FASTER WHERE THE AUDIENCE WILL NEVER SEE THE DIFFERENCE
+
+Our engineering review of E17 is separate. Do not repeat it. If its timings
+are already available, apply relevant preview advice. No investigation,
+instrumentation project or engine edits in this assignment.
+
+1   Reuse the E17 set, drawing, lens, light, wood, iron, thread and linen
+    wherever suitable. Spend the design time on the spiral, its drive and
+    the camera. Keep the previous work sealed. Start a fresh editable 03.
+
+2   Use a small set of rough frames for the join, first separation, full
+    silhouette, anchored base and exit curve. Use the cheapest documented
+    draft settings that can answer each question. When motion needs a
+    check, test just the affected stretch at low cost. If draft controls
+    are limited, preview fewer frames. Full resolution for a few critical
+    frames. Test the fastest turn at final sampling before the main run.
+    Inspect the moving seam, contact and last arc. No full preview movie
+    by default. Each extra test needs a specific visible uncertainty.
+
+3   Aim to start the main pass within two hours of active production if
+    the picture is ready. This is a planning target. If it slips, give
+    Nick a short update with the visible issue, next fix and revised ETA.
+    Carry on without waiting for routine approvals. Avoid endless variants.
+    If a large retry looks necessary, preserve the good take and isolate
+    the actual fault before spending another full pass.
+
+4   Keep final 1080p30, E17’s 48 shutter/aperture samples per frame,
+    managed validation, verification and restart integrity. No reduction
+    in final quality. One final main camera. No extra proof films, long
+    alternate takes, disengaged animation or separate technical report.
+    Use a few draft stills privately if a second view resolves a question.
+
+5   Give Nick the joined film as soon as the picture passes. Review at
+    normal speed. Check both the F476/F477 transition and the final
+    motion. Reuse the first 477 approved frames without rendering them
+    again. Join without video re-encoding where compatible. Keep the new
+    shot editable and its clean render available locally. One compact ZIP
+    containing 01_Opening.mp4 and a brief 02_Review.txt is enough.
+    No separate copies for me to download.
+
+In the note include the version and reopen path, weakest moment, what was
+directed by hand, final arc geometry and any limitation. Give the UTC start,
+first main launch, main finish and delivery. From existing records only,
+separate draft and final CPU validation, render worker time, admission and
+unexplained time. Count any overlaps once. If unknown, say so.
+
+WINDOWS
+
+Read the installed starter and confirm the selected private edition.
+[ASHEN]\START_HERE.md
+
+Read the project OPEN.md and Edits\E17\FIRST_USE.md. In PowerShell 7
+use the managed route to verify the protected source.
+
+Set-Location -LiteralPath '[FILM]\02'
+& .\Studio\manage.ps1 verify E17
+
+Use the documented separate project or revision route, local space check,
+automatic GPU sharing, Nick’s priority and installed resource safeguards.
+No additional discretionary quiet thresholds or sleeps. After an actual
+yield use the supported continuation promptly when permitted. Keep the
+last good checkpoint. Respect holds and real resource limits. Report a
+persistent blocker with the last good frame and exact reason. No busy loop.
+No changes to installation, other projects, original assets or sealed takes.
+No Git, uploads, publication, spending or cleanup. Keep the private runtime
+and dependencies out of the pack. Return the ZIP and joined movie paths first.

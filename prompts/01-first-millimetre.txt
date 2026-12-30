@@ -1,0 +1,153 @@
+A LITTLE FURTHER
+01  /  THE FIRST MILLIMETRE                                      PRIVATE
+Director’s brief for Nick’s Windows Codex                         27 Dec 2026
+
+Make just this one shot. This is our first film trial on Edition 06. You own the
+build, methods, artistic refinement and local testing. Please take it all the
+way to a compact review cut in this session. No other shots yet.
+
+THE PICTURE
+
+A dark line on a drawing casts a shadow. It is a thread. It pulls, and the tip
+of a little wooden wing comes off the paper. For the first time in the film
+we can see daylight under something that was drawn.
+
+I want to feel the exact instant the tip lets go. For the last beat the
+audience should be looking at a stripe of sunlight no wider than a fingernail.
+We will remember that gap when Ingenuity leaves its shadow on Mars.
+
+A single unbroken five-second take. 150 frames numbered 000–149. 1080p30.
+Silent. Build one articulated section of an experimental wing, entering from
+left and tapering to the right, in a pool of late-afternoon window light on
+a sheet of warm ivory laid paper. Use an original workshop study informed by
+Leonardo’s Codex on the Flight of Birds, folio 11 verso. This is an imagined
+working miniature. Preserve the historic distinction in Notes/Sources.md.
+
+READ THE LOOK
+
+After the local starter and checks, open Art/Light_and_finish.png at full size.
+This concept sets the craft, scale, intimacy and light. Improve the rigging.
+The upper silk must reach a lug that moves with the outer member, beyond the
+last active pivot. Give the leather two real attachments and room to flex.
+Leave more space beyond the tip and a larger, unmistakable gap at the end.
+The picture is a visual reference only. Build all hero geometry, light and
+shadows in Ashen. Never project the picture into the shot or move its pixels.
+
+THE TAKE    (frame numbers are editorial targets)
+
+000–016    A nib-thin brown line, a few searching strokes, a pale ghost of red
+           chalk. The first minute filament catches the light almost at once.
+           We think we are looking at ink. No title or establishing shot.
+
+017–042    The line peels clear. A hairline shadow splits from it. One finer
+           pen stroke stays behind. The camera skims right with the separation.
+           A loose fibre on twisted silk tells us what the stroke has become.
+           This first impossible moment is the only magic in the shot.
+
+043–065    Follow the same strand to the first knuckle. Let the viewpoint
+           fall to just above the sheet. Discover the carved walnut, a dark
+           iron pin, the leather and the second joint. The page remains visible.
+           The taper is still resting on its ink mark. The root has support.
+
+066–085    The upper line loses its bow. Light glances across the tightening
+           turns. Stop the camera by frame 078. Both the pull and the point
+           of contact must be readable together. Keep the tip on the paper.
+
+086–095    It resists. The binding beds in. A leather crease changes. Nothing
+           else calls for attention. Especially keep the paper and light still.
+
+096–117    One pull opens the two connected joints. The tip releases late,
+           travels a fraction right and rises. An uninterrupted band of light separates
+           the wood from its own mark. The shadow remains on the paper.
+
+118–149    One very small give under load, then hold. Stay on the gap. Leave
+           a clean tail for the edit. No second flap, flying away or cutaway.
+
+THE STANDARD
+
+Matching The Catch loses this take. Its 01:06–01:14 sequence already gave
+us paper fibres, a spar aligned with its drawing, cord lashings and light
+through cloth. Exceed it in all three respects below. Play the enclosed
+Art/The_Catch_floor.mp4 once normally and again at critical frames. This is
+Nick's original private 66.3–75.3 s excerpt, without sound. Use it only
+for comparison, never in the new shot.
+
+1  Craft. At the next magnification discover where the tool stopped cutting,
+   grain turning into end grain, a peened rim and a satin wear arc around its
+   pin, real thread lay, faint ink feathering into the laid fibres. At normal
+   viewing size the simple shape wins. No catalogue of equally loud scratches.
+2  Force. A single upper pull shortens the available line, seats the binding,
+   takes the load and moves the joint. The rounded point is supported until
+   then. Releasing the connection stops lift. Preserve believable attachment,
+   strain, mechanical limits and release in a second view.
+3  Light. The ink stays put as real occlusion and cast shadow change. Resolve
+   the sliver of light without a painted highlight, a cut, a focus trick or
+   an exposure change. Check the high-res still AND the compressed moving shot.
+
+See Notes/Finish.md for the physical details and the supplied original
+material studies. Notes/Timing.md is an optional blocking reference. Adapt
+the geometry to the installed tools and protect the timing of the consequence.
+Do not claim a physical simulation for art-directed motion.
+
+KEEP OUT
+
+No humans or hands, red passenger, flying bird, whole workshop tour, aerial
+screw, modern objects, stock typography, labels, captions, score, fluttering
+paper, decorative cogs, heavy bloom, sparks, magic dust, fog or flare.
+No new engine, add-ons, external rendering, AI video, photo warps or scene
+plates. Work offline from this packet and authorised local resources.
+
+PROVE THE MOMENT
+
+At the intended camera and a second view displaced about 30 degrees, compare
+F095 grounded, F096 at initial separation, F102 during lift, F117 near peak
+and F135 settled, or the equivalent actual frames. Check at 100% and at
+laptop size. A subpixel first movement is fine. The held gap must be obvious.
+Prove the silk separating from its ink from both views too. If a nicer view
+is needed, revise the shot inside the project. Show the chosen full take.
+
+Give the same upstream pull to a released connection for a matched short
+control. The free end can travel. The load must now stay seated, including
+its contact shadow. Match camera, light, shot time, simulation seed and grade.
+The comparison must exercise the coupling, never just freeze the movie.
+
+Watch silently at speed before submitting. If the drawing, the pull or the
+release is unclear, revise and verify within the same assignment. Preserve
+prior takes. If a requirement hits a genuine engine limit, document the
+smallest reproducible case, save the useful work separately and report it.
+No work outside this one film trial.
+
+RETURN TO NICK
+
+One ZIP with 01_Clean.mp4 first, then 02_Other_Angle.mp4, 03_Release_Test.mp4
+(matched connected and disconnected), a small before/during/after proof
+and the reopening and review notes requested below. Use names close to
+these if the managed route dictates names. Include actual timings, frame
+numbers and weakest frame. Keep all source, rigs and materials editable in
+Nick’s project. Give Nick the pack path and the clean movie path first.
+Do not put spoilers, comparisons or diagnostic overlays in the clean cut.
+
+The following operating instructions apply in full. This shot’s wing and
+disconnected tendon replace the example of a stone and pulley.
+
+———— BEGIN WINDOWS CODEX BRIEF ————
+
+Make one original, editable, private ASHEN shot from the brief above on Nick’s tested Windows laptop. Aim for a silent 4–5 second preview at 1920 × 1080 and 30 fps unless the shot brief specifies otherwise.
+
+1. Open the installed Edition 06 starter first.
+
+[ASHEN]\START_HERE.md
+
+Use its documented launcher, host and installation checks, project creation, verification, rendering and revision workflow. Confirm the candidate actually selected is 04_Private_v006. The reported installation has 1,070 files. If the starter is absent or the identity or verification fails, report the exact obstacle. Do not substitute another engine, repair the installation or use the screening ZIP as a runtime.
+
+2. Create a fresh project and separate outputs outside the installation and Downloads. Check current free space against the local guard. Keep automatic GPU sharing enabled and give Nick priority. Leave private v002, public Core RC6, studios, client work, shared files, defaults, originals and prior evidence untouched. No Git activity, uploads, publication, spending or cleanup.
+
+3. Find suitable techniques through the starter. Check each suggestion against every required effect and exclusion. Narrow the search if it adds unwanted elements or misses a requirement. Record what you chose and why. Keep the artwork, geometry, finish, motion, camera and lighting in the project. If something is unsupported, identify it and keep the usable work separate. No engine modifications.
+
+4. Prove the hardest instant before polishing the whole shot. Use real dimensional geometry, attached surface detail, believable contact and shadows. Check the instant before, at and after the action from the main camera and briefly from another angle. Make one short matched comparison with the driving action disengaged. In the pulley example, the wheel can turn but the disconnected rope must leave the stone grounded. State which motion is hand-directed.
+
+5. Render the clean shot through the documented managed route. Verify the movie and play it at normal speed. After any edit, preserve the previous take and verify the revision again. Keep technical checks separate from artistic judgement.
+
+6. Return one compact private review pack. Put the clean MP4 first, then the alternate view, matched comparison and a short note giving the actual edition, editable project location, how to reopen it, any assistance or workarounds, weakest frame and time spent rendering versus preparation and checks. Keep the engine and private dependencies out of the pack. Leave the project intact for Nick’s review.
+
+———— END WINDOWS CODEX BRIEF ————

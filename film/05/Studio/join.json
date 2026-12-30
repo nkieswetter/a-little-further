@@ -1,0 +1,19 @@
+{
+  "previous": "04",
+  "first": 1255,
+  "stop": 1861,
+  "title": "05_The_Second_Shadow",
+  "prior_revision": "E12",
+  "tags": [
+    "LightJoin",
+    "PairFlight",
+    "InkRail",
+    "HighGrass",
+    "BarleyMain"
+  ],
+  "skip": {
+    "PairFlight": 32
+  },
+  "master": "05_The_Second_Shadow_Final.mp4",
+  "review": "Delivery/Waterline/01_Opening.mp4"
+}

@@ -1,0 +1,320 @@
+A LITTLE FURTHER     /     07–10     /     THROUGH THE LAST NOTE
+Nick’s overnight direction for Windows Codex     •     Private ASHEN 04 Edition 06
+
+R01 is our approved working cut. The paper, valley, dunes, camp and broken
+skid stay. Nick has one reservation about the stork. Its pass comes last.
+
+Tonight make the rest of the film in ASHEN. This supersedes the old stop
+at F2541. Aim for one polished, playable film from the first line of ink
+to the end of the music by morning. Work through 07, 08, 09 and 10 in
+order. Finish, check and save a playable joined cut after each chapter.
+Give Nick the path and carry straight on. No routine approval stops.
+If interrupted, reopen the most recent verified work and continue.
+
+The audience already knows what happens when the left wing gets that
+close to the sand. Make them brace for it. The most important thing you
+will direct tonight is the impact that never comes.
+
+THE CUT
+
+Read the installed starter and the actual R01 handover first.
+[ASHEN]\START_HERE.md
+[FILM]\R01\OPEN.md
+In R01 read Studio\Continuity07.txt and Evidence\ShoeReturn.json,
+WingPerch.json, PortTip.json and LaunchGround.json. Reopen and verify
+through the documented installed Start.ps1 / managed project route.
+Use fresh, recoverable edits. Never write over a sealed source or take.
+
+Use R01’s joined 01_Opening.mp4 through F2541. Check the film hash
+677ae58fa3f9d048a6bf2751480e936be95f90f3103250a8b3c5bd72b9fbc7ae
+Preserve all 2,542 decoded pictures, including the nine near-black frames.
+Copy compatible streams. There is one optional, reversible exception below.
+
+Silent 1920 × 1080 at 30 fps. Global frames start at zero, inclusive.
+Plan for full music edit 01. Source seconds = 19.000 + F/30. The director
+adds the score. No audio needed here. Follow these cues exactly.
+
+                        New frames      Joined count     End exclusive
+07  F2542–3300              759             3,301           110.033 s
+08  F3301–3963              663             3,964           132.133 s
+09  F3964–4512              549             4,513           150.433 s
+10  F4513–5123              611             5,124           170.800 s
+
+The Catch is the floor. Use the best of R01 as the minimum here. Keep the
+original reference and material artwork process on dimensional geometry.
+The closer we get, the more we discover. No people, hands, human shadows,
+reflections or narration. Compose around occupied positions. Never show
+an empty pilot station flying itself. No explanatory graphics. Retain
+editable, restrained captions and clean pictures for the final mix.
+
+07     THE RETURN     /     17 DECEMBER 1903
+
+F2542–2618   On the downbeat, open on the very same brass slot and grain
+eye. The gap has gone. Leave the old wood on our side of the repair. The
+light picks out a new cut, tight joint and fresh timber towards the nose.
+Give the eye time to recognise the mend. Set “17 December 1903” in the
+same hand as the first date. Establish level ground on the 17th. The
+downhill attempt on the 14th is over.
+
+Use the recorded pupil and lens. At 1080p from top left, slot centre
+(1639.34, 610.52), joint (1317.50, 562.31), focus 1.856321 m. Look at
+F2515–2532 and the proposed pickup either side of the black at speed.
+The repair is our dramatisation. Keep it modest.
+
+F2619–2655   Ride a chain link from sprocket to the propeller root. Oil
+in the roller, timber built in laminations, one worn edge catching light.
+Recall the tension in the very first silk thread.
+
+F2656–2693   Nick’s idea. Two people beyond the frame give the two rear
+propellers one firm simultaneous pull. Opposite rotation, one common
+engine, one crossed chain. The drive takes up. A blade almost stops on
+compression. For a fraction of a second we wonder whether it will go.
+
+F2694        It catches. Exactly 89.800 seconds into the film.
+
+F2694–2845   One uneven impulse, then sustained power. Find the other
+propeller through the struts as the stay begins to hum. Keep rotation,
+chains and engine phase mechanically linked through the shutter. Read
+both directions before the blur builds. No repeated misfires, reversing
+strobe or starter motor. Show a taut restraint and a stationary Flyer
+before leaving this beat. The hesitation is our staging.
+
+F2846–2997   Get down at sand level. A tiny clump by the skid crumbles.
+The loose grains run backwards through the propwash. The brass screw
+has scarcely shifted against a nick in the rail. All that power, held.
+
+F2998–3148   Pick up the vibrating wire and follow it into the fastening.
+Let a travelling reflection reveal its tension. Move closer until the
+audience is willing it to let go. Vary the rhythm. No countdown.
+
+F3149–3300   Release. The line falls slack and the dolly starts rolling.
+Give the first few inches weight. Then the supports pass faster. Keep
+the rail on level ground. Let the bicycle hubs and guide earn a glimpse.
+
+Build F2846–3148 as one removable 303-frame passage. Render it for the
+full cut. F2845 must also cut cleanly straight to F3149, with the same
+power, wind and light. Keep clean edit points for the shorter score 01B.
+Make one movie. If this passage alone would cost us the ending, use
+01B for the joined review, cutting F2845 direct to F3149. Keep the
+same source frame IDs for all work. In that case only, subtract 303
+from the joined positions from F3149 on. The four checkpoint counts
+become 2,998 / 3,661 / 4,210 / 4,821. Label the choice clearly in the
+review. Never change the two flight durations.
+
+08     A LITTLE FURTHER     /     TWELVE REAL SECONDS
+
+F3301–3394   Slip back into the saved outboard camera, 67.02° horizontal.
+Look at F2362–2467 before building this. Bring back the same piece of
+rigging, the same edge of cloth, the same corner in which the sand hurt
+us. The skids lift off the dolly at F3395. Leave the dolly on the rail.
+
+F3395–3754   One shot. Exactly 360 consecutive airborne pictures. The
+mounted lens stays with the machine. No cut, retime, interpolation,
+dissolve, cutaway or text during the twelve seconds. Target about 120 ft
+(36.6 m) over the ground, low in a strong headwind. Pitch corrections,
+modest ground speed, a living fabric bay. Keep the horizon believable.
+
+  F3395–3499   First 105 frames clear. The nose hunts. The left edge
+               dips. Recall the framing of the failure on a new path.
+  F3500        Our old contact frame. Keep rolling. The dark edge of
+               the tip comes close to the sand and a thin strip of
+               sunlit ground survives between it and its shadow.
+  F3500–3603   Let the strip widen. We realise we are still flying.
+  F3604–3698   Shadow crosses uneven sand. One measured correction and
+               the ground comes back. Let the wind supply the speed.
+  F3699–3754   Density in the passing sand rises. Skids approach.
+               Keep the entire aircraft clear through F3754.
+
+F3755–3868   First touchdown on the last massed hit. The skids take the
+load. A short run, fabric and wire still moving after everything stops.
+Carry our eye onto the hem of the lower left wing.
+
+F3869–3963   As the piano returns, hold the moving hem under the words
+
+                         12 seconds.    120 feet.
+
+Check clearance and continuity on the actual motion. At laptop size,
+does the viewer hold their breath at F3500 without being told to?
+
+09     THE THREAD     /     KEEP THE DESTINATION SECRET
+
+F3964–4057   Move into that lower left wing. Unbleached cotton muslin.
+Fine twisted yarn, a plain over-and-under weave, pressure where one
+thread crosses another, stray fibres backlit along a single opening.
+Let one filament cross black like the silk at the beginning. The cloth
+remains on the Flyer. Nothing tears off or flies into space.
+
+F4058–4207   On the low note, a fine curve of blue daylight appears
+through the space between the strands. At first it could be the edge
+of a fibre. Change focus. It is Earth. Give us the shock of the scale.
+A slim atmosphere, a weather system breaking up below it, night falling
+round the sphere. Let Earth get small enough to fit through the weave.
+
+F4208–4340   Leave the blue behind. As the lens travels, a few points
+of light hold position a moment too long. One slides across a crease.
+We are looking at glints in folded amber film. Use a deliberate optical
+match to cross the years. No rocket, tunnel, literal trip or stock plate.
+
+F4341–4435   Find the weave again through its protective film, then
+move just far enough to see how carefully somebody fastened it. This
+tiny object is the reason for the entire film. Give it the opening’s
+level of craftsmanship. No destination, name or wide view yet.
+
+Model one physical assembly for 09 and 10. NASA/JPL PIA24438 shows the
+original 13 mm square. PIA24291 shows the installation. Cloth enclosed
+and secured to a cable beneath the dark, chequered solar panel. A fold
+of orange-brown tape hugging the bend, a sliver of golden cloth visible,
+a blue return wire, fine white lacing. Three wraps cross at a minute grey
+dot of epoxy. Put the dot in. Keep the packet small, tight and secure.
+Let the lens come close. No exposed flag of cloth or invented writing.
+
+F4436–4512   Two piano notes. A blade glint one way, another the other.
+Two coaxial rotors begin to turn. Look from under the panel, guarding
+the sky colour. Think back to Leonardo’s screw that turned on the desk
+and stayed there. Cut outside at the swell, eliding the rest of spin-up.
+
+10     ANOTHER SKY     /     ONE MORE MILLIMETRE
+
+F4513–4645   A fine black landing leg resting on ochre grit. The rotors
+are at speed. A beat of weight. Then daylight under the foot. Look at
+F096–118 first. At F102 the wooden point lifts near 81% across and 61%
+down. Use that composition and light gap for the nearest foot here.
+Do it with the actual shot. No flashback. Only now let the lens rise
+enough to discover four legs, the little gold body and a Martian horizon.
+
+Design to Ingenuity’s proportions. Height about 49 cm, two stacked
+1.2 m diameter rotors with two carbon blades each, four splayed composite
+legs, solar panel above. Model the creased insulation, fixings,
+harness, mast and blade roots. Test counter-rotation and exposure blur in
+motion at 30p. At full speed avoid frozen blades and solid painted discs.
+
+Give Jezero a distinct geology. In focus, one angular stone embedded in
+fines, small wind tails, a scatter changing in size and density. Beyond,
+low broken rims lost in dusty distance and a pale, warm sky. One sun,
+coherent contact shadows, restrained dust if any. Keep the aircraft tiny
+against the place. Avoid red-filtered Kitty Hawk and generic crater rows.
+
+F4646–4777   A first-flight excerpt. Rise towards a hover roughly three
+metres up. Hold over the same patch of ground with a small correction.
+Let the camera give us scale. Keep the little shadow in sight.
+
+                         Wright Brothers Field
+                         Mars · 19 April 2021
+
+F4778–4966   Return briefly beneath the panel. Find that amber fold and
+white knot instantly. Then cut wide enough to feel how small this thing
+is. Let the following words stay comfortably readable across the cut.
+
+                  Ingenuity carried a piece of cloth
+                  from the Wright Flyer’s lower left wing.
+
+F4967–5123   Land the title on the low closing note. Leave it room to
+resonate. A quiet fade through the tail. No further reveal or end logo.
+
+                            A Little Further
+
+Aim for a calm, beautifully spaced title and unobtrusive, high-contrast
+captions with a consistent safe area. Move compositions to make room for
+them. Check every word at laptop and phone size. Preserve clean versions.
+All frames to F5123 count, including the musical decay.
+
+HISTORICAL DESIGN REFERENCES    /    facts and design evidence only
+
+The directions above are enough to proceed offline. If references are
+available use them for proportions and materials. Build original ASHEN
+shots. No research detour, external uploads or photographic backdrops.
+
+NPS, linked start, holdback, rail and dolly
+https://www.nps.gov/places/7-getting-off-the-ground.htm
+https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm
+NASA/JPL, swatch before and after mounting
+https://www.jpl.nasa.gov/images/pia24438-pride-of-the-west-mdash-and-mars/
+https://science.nasa.gov/photojournal/swatch-of-wright-brothers-flyer-1-attached-to-mars-helicopter/
+NASA/JPL, proportions and first flight
+https://www.jpl.nasa.gov/news/press_kits/mars_2020/ingenuity/landing/quick_facts/
+https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/
+
+OPTIONAL     /     PINIONS     /     AFTER A VERIFIED ENDING IS SAFE
+
+If time permits, finish one focused improvement in a separate revision
+of R01 Pinions E17b. Confine any replacement to the necessary pictures
+inside F1287–1405. Keep the safe full cut. Use spare CPU time during
+managed waits for preparation if it won’t delay 07–10.
+
+Watch the bank from 44.3 s. Compare F1376, F1385 and the run to F1406.
+The white coverts catch light in tidy scalloped rows. There is a join
+behind the head. The dark flight feathers move as one rigid fan.
+
+• Blend the crown, nape and neck through a continuous taper and short
+  directional feathers. Remove the collar in both silhouette and light.
+  Let scapulars overlap the shoulder and break up the straight seam.
+• Vary covert breadth, overlap, lifted edges and softness by tract.
+  Let the white retain warm lit surfaces, cool occlusion and delicate
+  edge transmission. Break the even shine. Black feathers need tapered
+  shafts, asymmetric vane detail and a restrained grazing sheen. Avoid
+  tiled barbs, bright outlines and general noise.
+• Let one change in load travel out from the wrist. A few outer tips
+  flex, separate by slightly different amounts, lag and settle. Keep
+  the glide, shadow timing, lens and body path. No flap or random flutter.
+  Preserve the original final fan and shaft registration into F1406 ink.
+  It already matches to within a pixel. Protect that cut above all.
+
+Compare short moving windows at 1× against R01. Accept the revision only
+if the bird reads as alive, feathers stay stable and the ink cut is as
+good. Otherwise retain R01. No repeat cycle. Report which cut is in use.
+
+KEEP PRODUCTION MOVING
+
+1. Use 05’s composed local transforms and R01’s sets. Build the fixed
+   drive, rail, camp and terrain once. Move the aircraft as an assembly,
+   instance links along a path, animate only true relative movement.
+   Keep the wing camera attached. Concentrate detailed sand along the
+   close path. Limit actual woven fibres to the macro area, blend to the
+   same artwork at distance. Reuse one helicopter, cable and ground set.
+   Preserve off-screen shadow, reflection and occlusion contributors.
+
+2. Block a few cheap views, then use short consecutive native moving
+   samples from each distinct shot to test appearance and predict cost.
+   Focus on engine catch, close clearance, weave, rotor blur and foot
+   separation. Check at 1× and in crops. 48 samples is the reference.
+   Adopt a supported cheaper setting only after matching identical moving
+   frames with a real saving and no visible loss. If in doubt stay at 48.
+   Bring a visible trade to Nick with the comparison and minutes saved
+   before adopting it. Continue at reference quality meanwhile.
+
+3. Estimate chapter and overall finish from actual movement, including
+   build, validation, fixed startup, worker, admission and review. Count
+   overlapping clocks once. Report first estimate, material slips and
+   checkpoints. Above 2 s per moving frame for validation plus worker
+   after startup, spend at most 15 extra minutes on one targeted project
+   change, then retest identical frames. Isolate an expensive outlier,
+   work on independent shots and give the measured alternative. Avoid
+   redundant studies. A finished ending takes priority over bird work.
+
+4. Keep the installed managed route, validation, recovery, resource and
+   space checks, GPU sharing and Nick’s priority. Use supported resume
+   promptly when eligible. No extra quiet rules, busy polling, safeguards
+   bypass, engine or system changes, swaps, Git, publishing, purchases,
+   uploads or cleanup. Keep work local and private. On genuine holds,
+   use available time for independent design, assets or assembly.
+
+5. Verify every checkpoint for count, order, protected decoded pictures,
+   joins, normal-speed playback and reopen path. Confirm F3394/3395,
+   F3499/3500, F3754/3755 and the full airborne interval. Preserve good
+   shots and recover locally. Leave a playable cut if work is interrupted.
+   No placeholder pictures or blank inserts. Record the next exact action.
+
+DELIVER ONE PRIVATE DIRECTOR REVIEW
+
+Joined film and ZIP paths first. Verify a compact ZIP containing only
+01_Opening.mp4 (latest continuous silent cut) and 02_Review.txt. Preserve
+editable sources, clean plates and working checkpoints locally. No full
+alternate films or proof reels. In the note give frame count, music edit,
+caption times, stork decision, strongest and weakest moments, what was
+staged by hand, limitations and exact reopen paths. Include actual UTC
+start, first main render, finish, delivery, samples, worker, validation,
+admission, retries and net waits. State what saved time on which frames.
+If incomplete, list finished shots beyond the join and the resume point.
+
+If nothing else is said in the morning, I want Nick to see a sliver of
+light under that foot and remember the point of wood on the paper.
